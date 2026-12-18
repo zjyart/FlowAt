@@ -1,8 +1,8 @@
 <p align="center"><img src="media/flowat.png" width="128" alt="浮了的红色浮标图标"></p>
 <h1 align="center">浮了 · FlowAt</h1>
 <p align="center">给 Mac 的流量监测工具。看实时网速，也能回头查出是哪款应用用掉了流量。</p>
-<p align="center"><b>4.5 · Build 54</b>　 ·　macOS 13+　 ·　Apple 芯片</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.5.0/FlowAt-4.5-Build54-arm64.dmg"><strong>下载 DMG</strong></a>　 ·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.5.0/FlowAt-4.5-Build54-arm64.zip">下载 ZIP</a>　 ·　<a href="https://github.com/zjyart/FlowAt/releases">更新记录</a>　 ·　<a href="PRIVACY.md">隐私说明</a></p>
+<p align="center"><b>4.5.1 · Build 55</b>　 ·　macOS 13+　 ·　Apple 芯片</p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.5.1/FlowAt-4.5.1-Build55-arm64.dmg"><strong>下载 DMG</strong></a>　 ·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.5.1/FlowAt-4.5.1-Build55-arm64.zip">下载 ZIP</a>　 ·　<a href="https://github.com/zjyart/FlowAt/releases">更新记录</a>　 ·　<a href="PRIVACY.md">隐私说明</a></p>
 
 ![概览中同时显示实时上传与下载曲线、累计用量柱图、来源应用和流量路径](media/home.png)
 
@@ -18,6 +18,10 @@
 
 *以上为演示数据。*
 
+## IP 出口信息
+
+欢迎页可开启自动检测。FlowAt 检查当前公网 IP、国家和 IP 信誉分级。启动、网络变化与打开菜单栏小窗前会检查，检测结果不会发送流量记录或应用列表。服务商会收到出口 IP，详情见[隐私说明](PRIVACY.md)。设置里可以关闭自动检测，也可以保存自己的服务密钥。
+
 ## 日常使用
 
 - **菜单栏**　关掉主窗口仍能看网速。可以切换小窗里的指标，并设置开机登录时自动启动。
@@ -31,7 +35,7 @@
 2. 打开磁盘映像或解压，将 FlowAt 拖入「应用程序」文件夹。
 3. 打开一次即可进入主窗口，菜单栏小工具会一同加载。首次使用会显示欢迎页，可以在这里关闭默认开启的使用统计。
 
-这个版本需要 Apple 芯片和 macOS 13 或更新的系统。安装包只做了本地签名，未经 Apple 公证，macOS 可能阻止打开。下载后可对照 [SHA-256 校验值](SHA256-4.5-Build54.txt) 核实文件。请遵守设备的安全策略。
+这个版本需要 Apple 芯片和 macOS 13 或更新的系统。安装包只做了本地签名，未经 Apple 公证，macOS 可能阻止打开。下载后可对照 [SHA-256 校验值](SHA256-4.5.1-Build55.txt) 核实文件。请遵守设备的安全策略。
 
 ## 数据与反馈
 
