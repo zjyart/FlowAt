@@ -1,18 +1,18 @@
 <p align="center"><img src="media/flowat.png" width="122" alt="「浮了」的浮标图标"></p>
 <h1 align="center">「浮了」 · FlowAt</h1>
 <p align="center">在 Mac 上看实时网速，点一下用量高峰，就能查到哪些应用在传输。</p>
-<p align="center"><b>4.6.2 · Build 58</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.6.2/FlowAt-4.6.2-Build58-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="docs/">界面展示</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.6.2/FlowAt-4.6.2-Build58-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.6.2-Build58.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
+<p align="center"><b>4.6.3 · Build 59</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.6.3/FlowAt-4.6.3-Build59-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="docs/">界面展示</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.6.3/FlowAt-4.6.3-Build59-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.6.3-Build59.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
 
 本版尚未提交 Mac App Store。更新后首次启动可在欢迎页查看本版改动。本内测版使用本地临时签名，未经 Apple 公证。安装前请核对来源，并阅读下方的安装步骤和[数据说明](PRIVACY.md)。仓库提供闭源应用安装包和使用文档。
 
-![概览的双向网速曲线、累计用量和来源应用，使用示例数据](docs/overview-462.png)
+![概览的双向网速曲线、累计用量和来源应用，使用示例数据](docs/overview-463.png)
 
 ## 哪些应用在使用 VPN？
 
 在概览中点速率旁的 VPN 盾牌与收发箭头，网速、累计用量、应用排行和路径仪表会一起变化。点一根小时柱，进入同一时段的隧道应用明细。关闭筛选即可回到原来的视图。
 
-![概览切换为隧道收发、累计用量和应用来源](docs/tunnel-462.png)
+![概览切换为隧道收发、累计用量和应用来源](docs/tunnel-463.png)
 
 网卡统计含传输开销，应用统计只包含可识别的连接。多层隧道可能重复经过同一批字节。两者不能相加，统计口径不符时不计算归属率。从 Build 56 开始记录隧道每小时与应用双向明细，不回填旧记录。
 
@@ -20,17 +20,19 @@
 
 在「流量分析」里划选时段或停在某个应用上，分时曲线和流量构成图会一起高亮。点一条路径可以锁定，再点一次解锁。五档变化只用于分析，最高档才在页面内显示提示。历史查询支持自选时间，移动与热点可设置每日额度。
 
-![分时用量、流量构成与应用排行](docs/analysis-462.png)
+![分时用量、流量构成与应用排行](docs/analysis-463.png)
 
 ## 这台 Mac 现在的网络环境如何？
 
 「网络环境情报」提供三个视角。点分数看每项判定，点线路看对应接口，点风险项查看原因。
 
 - **网络身份**　对照 IPv4、IPv6 和 DNS 走向，看哪些样本经过 VPN。按本机路由表取样，不向目标发包。可核对接口或手动输入的公网地址，查看地址类别、地区、网络编号（ASN）、机构和离线风险记录。
-- **VPN 流量**　查看隧道实时收发、近期曲线、应用用量和归属情况。回到概览点击小时柱可下钻。
+- **本机信息**　查看系统和芯片、时区与语言、显示与交互、内嵌浏览器。VPN 用量可在「VPN 与代理」查看。
 - **设备防护**　检查 Wi-Fi 加密、防火墙、FileVault 和系统完整性保护。资料不足时保留未知。系统设置和 Safari 可从页内打开。
 
-![环境评分和线路分流示意，使用示例数据](docs/environment-462.png)
+![环境评分和线路分流示意，使用示例数据](docs/environment-463.png)
+
+点「站点检测」后可选择开始检测，对照 Claude 的四个入口、Apple 和 Google 的响应与耗时。路由示意来自本机取样。HTTP 响应无法证明账号权限。
 
 图中分数用于演示。可按需向 Cloudflare 核对此次连接的公网出口，或在「设置 → 隐私」开启自动核对。默认仅本机检查。分数反映本机能核实的配置，详见[评分与隐私说明](PRIVACY.md)。接口地址可能位于局域网内。仅凭本机无法确定网站所见出口、共用人数或匿名性。离线库未命中也无法证明 IP 安全。
 
@@ -38,11 +40,11 @@
 
 ## 安装和升级
 
-1. 下载 DMG，核对[文件校验值](SHA256-4.6.2-Build58.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
+1. 下载 DMG，核对[文件校验值](SHA256-4.6.3-Build59.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
 2. 打开磁盘，沿蓝色箭头把 FlowAt.app 拖进「应用程序」。从该目录打开一次，主窗口与菜单栏就会一起启动。旧历史目录沿用。
 3. macOS 如果提示无法验证开发者，请先核对来源。仅在确认可信后，根据 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，到「系统设置 → 隐私与安全性」查看是否可为 FlowAt 选择「仍要打开」。如提示恶意软件、文件损坏或设备管理限制，请停止安装。请勿关闭系统保护。
 4. 首次安装会尝试注册登录启动，可在「设置 → 通用」调整。关闭窗口会保留菜单栏监测，可从菜单栏退出。
 
-**Build 55 及以前的用户需手动升级一次。** 从 Build 56 开始，应用在启动和运行期间检查 GitHub 最新发布版。从 Build 57 起还会在唤醒且上次成功检查已满一小时时补查，发现新版会提示。也可在「设置 → 通用」或菜单栏右键检查。安装由你确认。
+**4.6.2 及更早版本需手动安装一次。** 4.6.3 起可在「设置 → 通用」或菜单栏检查版本，点「下载更新」后由应用验证签名和完整性，再点「安装并重新打开」。需从可写的「应用程序」目录运行。旧版保留在 ~/Library/Application Support/FlowAt Updates/。macOS 仍可能要求确认。
 
 安装与版本统计默认开启，可在「设置 → 隐私」关闭。详情见[隐私、安全与使用说明](PRIVACY.md)。开发者网站为 [zhaojunyu.com](https://zhaojunyu.com/)。如需[反馈问题](https://github.com/zjyart/FlowAt/issues/new)，请附系统版本、构建号和复现步骤，先遮盖地址、应用列表及个人信息。[软件许可和第三方归属](LICENSE.md)
