@@ -2,7 +2,7 @@
 <html lang="zh-Hans">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>「浮了」FlowAt · Mac 流量监测</title>
-<meta name="description" content="看清 Mac 上的网速、用量和流量路径，找出峰值背后的应用，核对出口、站点响应和网络配置。">
+<meta name="description" content="看清 Mac 上的网速、用量和流量路径，找出峰值背后的应用，核对出口、AI 站点评分和网络配置。">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="flowat.svg">
 <style>
@@ -35,22 +35,22 @@ figure{position:relative;max-width:1020px;margin:62px auto 0;scroll-margin-top:3
 <small>「浮了」 FOR MAC</small>
 <h1>看清每一次流量起伏</h1>
 <p>点一下用量高峰，看看哪些应用在联网。</p>
-<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.6.4/FlowAt-4.6.4-Build60-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
-<div class="note">4.6.4 · Apple 芯片 · macOS 13 及以上</div>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.6.7/FlowAt-4.6.7-Build63-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.6.7 内测 · Apple 芯片 · macOS 13 及以上</div>
 </section>
 <figure id="tour">
-<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-464.png"><img alt="隧道筛选，使用示例数据" src="tunnel-464.png"><img alt="用量分析，使用示例数据" src="analysis-464.png"><img alt="网络环境，使用示例数据" src="environment-464.png"><img alt="六站诊断，使用示例数据" src="services-464.png"></div>
-<div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button><button aria-pressed="false">站点诊断</button></div>
+<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-467.png"><img alt="隧道筛选，使用示例数据" src="tunnel-467.png"><img alt="用量分析，使用示例数据" src="analysis-467.png"><img alt="网络环境，使用示例数据" src="environment-467.png"><img alt="三站评分，使用示例数据" src="services-467.png"></div>
+<div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button><button aria-pressed="false">AI 站点评分</button></div>
 <figcaption aria-live="polite">上行、下行和每小时用量，一眼看清。图中为示例数据。</figcaption>
 </figure>
 <section id="install" class="install">
-<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.6.4">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
+<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.6.7">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
 <div><h2>安装前须知</h2><p>本版采用本地临时签名，未经 Apple 公证，尚未提交 Mac App Store。请先核对来源和校验值。如系统拦截，请查看 <a href="https://support.apple.com/zh-cn/102445">Apple 安装说明 ↗</a>。</p><p class="note">流量历史保存在 Mac 上。应用会向 GitHub 检查更新。基础安装与版本统计默认开启，可在设置中关闭。公网出口核对可选用 Cloudflare，网段风险在本机比对。</p></div>
 </section>
 <footer><span>© 2026 Junyu Zhao</span><nav><a href="https://zhaojunyu.com/">作品集 ↗</a><a href="https://github.com/zjyart/FlowAt/issues">反馈问题 ↗</a></nav></footer>
 </main>
 <script>
-const buttons=[...document.querySelectorAll('button')],shots=[...document.querySelectorAll('figure img')],labels=[document.querySelector('figcaption').textContent,'只看经过 VPN 隧道的流量，速率、用量和来源应用同步切换。','选中一段时间，沿着色带查看隧道、代理和直连分别对应哪些应用。','悬停分数与七段圆环，查看扣分依据。核对 DNS 路径、出口归属和授权清单。','四个 Claude 域名、两个参考站。区分认证、拒绝和无响应，点击应用中的域名查看耗时。'];
+const buttons=[...document.querySelectorAll('button')],shots=[...document.querySelectorAll('figure img')],labels=[document.querySelector('figcaption').textContent,'只看经过 VPN 隧道的流量，速率、用量和来源应用同步切换。','七天按小时展开。橙色代表高用量，白点标出峰值。悬停应用，查看它的分布。','悬停分数与七段圆环，查看扣分依据。核对 DNS 路径、出口归属和授权清单。','Claude、ChatGPT、Gemini 各有一份网络评分。点开分数查看本次请求与扣分依据。'];
 function select(i){buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);shots[j].classList.toggle('active',j===i);shots[j].setAttribute('aria-hidden',j!==i)});document.querySelector('figcaption').textContent=labels[i]}
 buttons.forEach((b,i)=>{b.onclick=()=>select(i);b.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const j=(i+(e.key==='ArrowRight'?1:buttons.length-1))%buttons.length;buttons[j].focus();select(j)}}});select(0)
 </script>
