@@ -19,7 +19,132 @@ figure{position:relative;max-width:1020px;margin:62px auto 0;scroll-margin-top:3
 .hero{isolation:isolate}.sea{z-index:-1;stroke-linejoin:round;stroke-linecap:round}
 @media(max-width:680px){.sea{width:100vw;top:calc(100% - 19px);height:144px}figure{margin-top:88px}.hero .note{padding:3px;text-shadow:0 2px 4px #0a1234}}
 @media(max-width:680px){.modes{display:flex;flex-wrap:wrap;width:100%;justify-content:center;gap:4px}.modes button{font-size:12px;padding:8px 9px}}
-.modes{flex-wrap:wrap}.changelog{max-width:900px;margin:72px auto 0}.changelog p{color:#c3d4f2;margin:12px 0 20px}.changelog summary{cursor:pointer;color:#8fceff;font-weight:550}.changelog ul{list-style:none;padding:0}.changelog li{display:grid;grid-template-columns:minmax(145px,21%) 1fr;gap:12px;color:#bed0ed;padding:17px 0;border-bottom:1px solid #9bc6ff21}.changelog b{color:#f1f6ff}@media(max-width:620px){.changelog li{display:block}.changelog b{display:block;margin-bottom:4px}.changelog{margin-top:48px}}</style>
+.modes{flex-wrap:wrap}.changelog{max-width:900px;margin:72px auto 0}.changelog p{color:#c3d4f2;margin:12px 0 20px}.changelog summary{cursor:pointer;color:#8fceff;font-weight:550}.changelog ul{list-style:none;padding:0}.changelog li{display:grid;grid-template-columns:minmax(145px,21%) 1fr;gap:12px;color:#bed0ed;padding:17px 0;border-bottom:1px solid #9bc6ff21}.changelog b{color:#f1f6ff}@media(max-width:620px){.changelog li{display:block}.changelog b{display:block;margin-bottom:4px}.changelog{margin-top:48px}}
+/* Each story pairs a decision with a reading from the same demo as the tour. */
+body{background-repeat:no-repeat;background-size:100% var(--intro-height,2040px);background-color:#060c20}
+#cases,.guide,.changelog,.install{max-width:1020px;margin-inline:auto}
+#cases{padding:clamp(22px,5vw,80px) 0 0}
+.scene{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,40fr) minmax(0,52fr);align-items:center;gap:8%;padding:clamp(68px,8vw,120px) 0}
+.scene+.scene,.guide,.changelog,footer{border-top:1px solid #b1ceff20}
+.scene.reverse{grid-template-columns:minmax(0,52fr) minmax(0,40fr)}
+.reverse .specimen{order:-1}
+.byline,.ticks,.meter-foot,.field-key,.legend{display:flex;align-items:center;font-size:14px;color:#9eb5d6;font-variant-numeric:tabular-nums}
+.byline{gap:13px;letter-spacing:.04em;margin-bottom:18px;color:#86cdfd;font-weight:500}
+.byline span{display:inline-flex;align-items:center;gap:13px}
+.byline span:before{content:'';height:1px;width:25px;background:#6596bd88}
+.words h2,.guide h2,.changelog h2,.install h2{letter-spacing:-.035em;font-size:clamp(30px,3.4vw,46px);line-height:1.22;font-weight:600;text-wrap:balance}
+.words p,.guide p,.changelog p,.install p,.check details p{line-height:1.85;color:#b2c5de;font-size:16px;text-wrap:pretty;margin:20px 0 0}
+.words p+p,.install p+p,.guide p+p{margin-top:12px}
+.specimen{position:relative;isolation:isolate;font-variant-numeric:tabular-nums}
+.specimen:before{content:"";position:absolute;z-index:-1;inset:-30% 0;background:radial-gradient(ellipse closest-side,#125bbe38,transparent);pointer-events:none}
+.instrument,.scorehead,.balance{display:flex;justify-content:space-between;align-items:center}
+.scope{display:inline-flex;background:#06102cb8;padding:3px;gap:3px;border-radius:12px}
+.scope button{padding:6px 13px;font-size:14px;border-radius:9px}
+.scope [aria-pressed=true]{background:linear-gradient(#f3faff,#c4deff);color:#112544;font-weight:570}
+.readout,.score,.balance{color:#a4c0e4;white-space:nowrap;font-size:15px}
+.value,.score,.balance strong{font-size:clamp(42px,4.5vw,64px);font-weight:550;letter-spacing:-.055em;line-height:1.1;color:#e6f5ff}
+.signal{width:100%;height:clamp(140px,13vw,195px);display:block;overflow:visible}
+.signal .traces{transition:opacity .5s ease}
+.signal .line{stroke-width:2.75;stroke-linecap:round;vector-effect:non-scaling-stroke;fill:none}
+.signal .pc,.signal .cr{filter:drop-shadow(0 0 5px #67bcffa3)}
+.rate[data-focus=app] .pc{opacity:.32;filter:none}
+.rate[data-focus=mac] .cr{opacity:0}
+.ticks,.meter-foot{justify-content:space-between;font-size:13px;letter-spacing:.015em}
+.legend{gap:18px;margin-top:20px;font-size:13px}
+.legend :first-child{color:#88dbff}.legend :nth-child(2){color:#ffa0bd}.legend :last-child{margin-left:auto}
+.meter{width:min(100%,440px);margin:auto;position:relative}
+.meter svg{width:100%;display:block;overflow:visible}
+.blue-arc{filter:drop-shadow(0 1px 9px #53cfff45)}
+.tip{filter:drop-shadow(0 0 10px #ff719e)}
+.balance{position:absolute;inset:auto 10% 6%;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:8px}
+.balance span{text-align:center;flex-basis:100%;font-size:15px}
+.balance strong{font-size:clamp(48px,5.2vw,74px)}
+.meter-foot{width:min(100%,410px);margin:12px auto 0;padding:0 4px}
+.check{padding:0 10px}
+.scorehead b{display:block;font-size:24px;letter-spacing:-.03em}
+.scorehead small{display:block;font-size:14px;color:#aac1e2;font-weight:400;letter-spacing:0}
+.score{color:#ffb59b;display:flex;align-items:baseline;gap:9px}
+.responses{margin:24px 0 0}
+.responses div{display:grid;grid-template-columns:1fr auto minmax(110px,35%);gap:10px;align-items:center;border-top:1px solid #b5d2ff1f;padding:14px 0;font-size:15px}
+.responses dd{margin:0;text-align:right;color:#c0d5f5}
+.responses dd:first-of-type{font-size:14px;color:#9fb2d5}
+.responses div:first-of-type dd:last-child{color:#ffb3a6}
+#diagnosis .check:before{background:radial-gradient(ellipse closest-side,#305bb332,transparent),radial-gradient(ellipse 45% 38% at 74% 35%,#ff638a13,transparent)}
+.field-art{position:relative;overflow:hidden;aspect-ratio:2.16;mask-image:linear-gradient(transparent,black 21% 83%,transparent 94%),radial-gradient(ellipse 56% 64% at 50% 51%,black 70%,transparent 100%);mask-composite:intersect;mix-blend-mode:screen}
+.field-art img{position:absolute;width:208%;height:auto;left:-34%;top:-113%;display:block}
+.field-key{justify-content:center;gap:12%;margin-top:16px;font-size:13px}
+.field-key b{display:block;margin-top:4px;font-size:clamp(18px,2vw,23px);font-weight:500;color:#e7f5ff}
+.field-key span:first-child b{color:#91dfff}
+.guide,.changelog,.install{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,52fr);gap:8%;padding:clamp(58px,7vw,94px) 0;margin-block:0}
+.guide h2,.changelog h2,.install h2{font-size:clamp(24px,2.45vw,34px)}
+.guide-title p,.changelog p{margin-top:12px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.guide summary,.check summary,.changelog summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 0;color:#e6f0ff;line-height:1.6;transition:color .2s;font-weight:500}
+.guide summary:after,.check summary:after,.changelog summary:after{content:'';flex:none;width:14px;height:14px;background:linear-gradient(currentColor,currentColor) center / 100% 1.5px no-repeat,linear-gradient(currentColor,currentColor) center / 1.5px 100% no-repeat;opacity:.8}
+.guide [open]>summary:after,.check [open]>summary:after,.changelog [open]>summary:after{background-size:100% 1.5px,0 0}
+.guide-list{margin-top:-15px}
+.guide details+details,.check details{border-top:1px solid #b1ceff20}
+.guide summary:hover,.check summary,.changelog summary,.guide a{color:#91d9ff}
+.guide details[open]{padding-bottom:20px}
+.guide details p,.check details p{font-size:15px;margin:0}
+.check summary{font-size:14px;padding:15px 0}
+.changelog{display:block}
+.changelog summary{width:fit-content;font-size:15px}
+.changelog details[open] summary{margin:4px 0}
+.changelog li{grid-template-columns:minmax(150px,22%) 1fr;line-height:1.8}
+.changelog h3{margin:42px 0 0}
+.install{align-items:start}
+.install nav{flex-wrap:wrap;gap:10px 18px}
+.install h2{margin:0}
+.install .note{font-size:14px;color:#a0b5d4}
+.install .get{margin:24px 0 0;color:#08132c}
+#cases :focus-visible,.guide :focus-visible,summary:focus-visible{outline:2px solid #a3dbff;outline-offset:4px}
+@media (min-width:761px) and (max-width:980px){
+ .scene,.guide,.install{column-gap:5%}.words h2{font-size:clamp(26px,3.42vw,34px)}
+ .words p,.install p{font-size:15px}.scope button{padding-inline:10px}.value{font-size:36px}.readout{font-size:13px}
+ .balance strong{font-size:46px}.check{padding:0}.responses div{font-size:14px}
+}
+@media (max-width:760px){
+ #cases,.guide,.changelog,.install{max-width:540px}
+ .scene,.scene.reverse,.guide,.install{grid-template-columns:minmax(0,1fr);gap:38px}
+ .scene{padding:56px 0}.reverse .specimen{order:0}.byline{margin-bottom:14px;font-size:13px}
+ .words h2{font-size:clamp(29px,7.7vw,38px)}
+ .words p,.guide p,.changelog p,.install p{font-size:15px;line-height:1.78;margin-top:14px}
+ .specimen:before{inset:-20% 0}.check{padding:0}.signal{height:120px}
+ .meter{width:94%}.balance strong{font-size:clamp(39px,11vw,60px)}.balance span{font-size:13px}
+ .responses div{font-size:14px;gap:6px}.responses dd:first-of-type{font-size:12px}
+ .instrument{gap:8px}.scope button{font-size:13px;padding:6px 10px}
+ .readout{font-size:13px}.value{font-size:clamp(31px,8.8vw,41px)}
+ .ticks,.meter-foot,.legend{font-size:12px}.legend{margin-top:12px}
+ .guide,.install,.changelog{padding:48px 0}
+ .guide summary{font-size:15px;padding:17px 0}.guide-list{margin-top:-18px}
+ .install nav{margin-bottom:0}.changelog li{font-size:15px}.install .note{font-size:13px}
+}
+@media(max-width:355px){.scope button{padding-inline:7px}.responses div{font-size:13px;grid-template-columns:1fr auto 96px}.install nav{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){
+ @supports (animation-timeline:view()){
+  .scene .specimen{animation:float-in both linear;animation-timeline:view();animation-range:entry 0% entry 75%}
+  @keyframes float-in{from{transform:translateY(16px);opacity:.55}to{transform:translateY(0);opacity:1}}
+ }
+}
+/* The original first screen was lit against a shorter page. Keep that light local. */
+body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
+@media(max-width:1133px){body{--intro-height:calc(1219px + 69.5vw)}}
+@media(max-width:835px){body{--intro-height:calc(1380px + 63vw)}}
+@media(max-width:680px){body{--intro-height:min(1787px,calc(1432.71875px + 68vw))}}
+@media(max-width:359px){body{--intro-height:1776px}}
+.install{position:relative;margin-top:78px;padding-top:78px}
+.install>.echo{position:absolute;inset:auto 0 calc(100% - 25px);width:100%;height:80px;mask-image:linear-gradient(to right,transparent,#000 14% 86%,transparent);pointer-events:none}
+.install>.echo path{vector-effect:non-scaling-stroke}
+.install .echo .lift{filter:drop-shadow(0 0 6px #80c4ff)}
+.install .echo .fall{filter:drop-shadow(0 0 5px #f8005c)}
+.install{border-color:transparent}
+.changelog{padding-bottom:20px}
+@media(max-width:760px){.install{margin-top:68px;padding-top:44px}.install>.echo{height:55px}}
+.hour-detail{display:block;width:100%;height:auto;margin-top:20px;border-radius:12px}
+
+</style>
 <header><a class="logo" href="./"><img src="flowat.svg" alt="">FlowAt</a><nav class="links"><a href="#tour">界面预览</a><a href="#install">安装指引</a><a href="https://github.com/zjyart/FlowAt">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
@@ -43,16 +168,138 @@ figure{position:relative;max-width:1020px;margin:62px auto 0;scroll-margin-top:3
 <div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button><button aria-pressed="false">AI 站点评分</button><button aria-pressed="false">Wi-Fi</button><button aria-pressed="false">空间测量</button></div>
 <figcaption aria-live="polite">上行、下行和每小时用量，一眼看清。图中为示例数据。</figcaption>
 </figure>
+<section id="cases" aria-label="四个使用场景，均为示例数据">
+  <article class="scene" id="traffic">
+    <div class="words">
+      <div class="byline">01 <span>应用速率</span></div>
+      <h2>网速突然飙高，<br>谁还在传数据？</h2>
+      <p>菜单栏显示 22.79 MB/s。把指针移到 Chrome 上，它此刻的收发合计为 5.57 MB/s。这只解释了约四分之一。沿着浅色的全机曲线，继续对照其他应用。</p>
+      <p>错过了高峰？点一下累计用量里的小时柱，就能看当时的应用排行。</p>
+    </div>
+    <div class="specimen rate" data-focus="app">
+      <div class="instrument">
+        <div class="scope" role="group" aria-label="对照示例速率">
+          <button type="button" aria-pressed="false" data-scope="mac">全机</button>
+          <button type="button" aria-pressed="true" data-scope="app">Chrome</button>
+        </div>
+        <div class="readout" aria-live="polite" aria-atomic="true"><span class="value">5.57</span> MB/s</div>
+      </div>
+      <svg class="signal" viewBox="0 14 842 166" aria-hidden="true" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="tint" x2="0" y2="1"><stop stop-color="#59d6ff" stop-opacity=".27"/><stop offset="1" stop-color="#4786ff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="taper"><stop stop-color="white" stop-opacity="0"/><stop offset=".09" stop-color="white"/><stop offset="1" stop-color="white"/></linearGradient>
+          <mask id="rim"><rect width="842" height="180" fill="url(#taper)"/></mask>
+        </defs>
+        <g mask="url(#rim)"><path d="M0 78.5H836" fill="none" stroke="#8fb5ff" stroke-opacity=".24" stroke-dasharray="5 8"/>
+          <g class="traces pc"><path class="line" stroke="#ff9ebb" d="M16.84,65.06C26.13 68.01 35.42 72.61 44.71 73.92C54 75.22 63.3 76.43 72.59 76.43C81.88 76.43 91.17 76.4 100.46 76.34C109.75 76.27 119.04 71.15 128.33 69.87C137.62 68.59 146.91 67.15 156.21 67.15C165.5 67.15 174.79 75.64 184.08 75.95C193.37 76.25 202.66 76.43 211.95 76.43C221.24 76.43 230.53 76.04 239.82 75.45C249.12 74.85 258.41 65.94 267.7 65.94C276.99 65.94 286.28 69.78 295.57 71.52C304.86 73.26 314.15 76.39 323.44 76.41C332.74 76.42 342.03 76.42 351.32 76.42C360.61 76.42 369.9 74.28 379.19 72.61C388.48 70.94 397.77 65.37 407.06 65.37C416.35 65.37 425.65 74.05 434.94 74.92C444.23 75.79 453.52 76.43 462.81 76.43C472.1 76.43 481.39 76.34 490.68 76.17C499.97 75.99 509.26 68.22 518.56 68.22C527.85 68.22 537.14 68.39 546.43 68.68C555.72 68.97 565.01 76.1 574.3 76.23C583.59 76.36 592.88 76.43 602.18 76.43C611.47 76.43 620.76 75.66 630.05 74.67C639.34 73.68 648.63 65.22 657.92 65.22C667.21 65.22 676.5 71.43 685.79 73.01C695.09 74.6 704.38 76.43 713.67 76.43C722.96 76.43 732.25 76.42 741.54 76.39C750.83 76.37 760.12 72.75 769.41 71.06C778.7 69.37 788 66.24 797.29 66.24C806.58 66.24 815.87 72.49 825.16 75.62"/><circle cx="825.16" cy="75.62" r="4" fill="#ff9ebb" stroke="#eef9ff" stroke-width="2"/><path class="line" stroke="#85dcff" d="M16.84,90.91C26.13 92.97 35.42 95.45 44.71 97.11C54 98.76 63.3 101.24 72.59 101.24C81.88 101.24 91.17 96.02 100.46 94.01C109.75 92 119.04 89.82 128.33 88.84C137.62 87.85 146.91 86.77 156.21 86.77C165.5 86.77 174.79 88.01 184.08 88.84C193.37 89.67 202.66 90.56 211.95 91.94C221.24 93.32 230.53 94.86 239.82 98.14C249.12 101.42 258.41 114.55 267.7 121.92C276.99 129.29 286.28 142.6 295.57 142.6C304.86 142.6 314.15 135.53 323.44 129.16C332.74 122.79 342.03 99.56 351.32 96.07C360.61 92.59 369.9 90.46 379.19 89.87C388.48 89.28 397.77 88.84 407.06 88.84C416.35 88.84 425.65 92.42 434.94 92.97C444.23 93.52 453.52 94.01 462.81 94.01C472.1 94.01 481.39 92.97 490.68 92.97C499.97 92.97 509.26 104.11 518.56 108.48C527.85 112.85 537.14 119.85 546.43 119.85C555.72 119.85 565.01 114.21 574.3 110.55C583.59 106.88 592.88 98.79 602.18 97.11C611.47 95.43 620.76 95.04 630.05 94.01C639.34 92.97 648.63 91.73 657.92 90.91C667.21 90.08 676.5 88.84 685.79 88.84C695.09 88.84 704.38 96.96 713.67 102.28C722.96 107.6 732.25 121.92 741.54 121.92C750.83 121.92 760.12 116.71 769.41 113.65C778.7 110.59 788 105.28 797.29 103.31C806.58 101.34 815.87 100.55 825.16 99.18"/><circle cx="825.16" cy="99.18" r="4" fill="#85dcff" stroke="#eef9ff" stroke-width="2"/></g><g class="traces cr"><path class="line" stroke="#ff9ebb" d="M16.84,77.4C26.13 77.59 35.42 77.93 44.71 77.97C54 78.02 63.3 78.05 72.59 78.05C81.88 78.05 91.17 77.94 100.46 77.78C109.75 77.63 119.04 76.15 128.33 75.88C137.62 75.6 146.91 75.34 156.21 75.34C165.5 75.34 174.79 77.76 184.08 77.83C193.37 77.91 202.66 77.96 211.95 77.96C221.24 77.96 230.53 77.81 239.82 77.59C249.12 77.37 258.41 74.3 267.7 74.3C276.99 74.3 286.28 75.92 295.57 76.53C304.86 77.15 314.15 78.01 323.44 78.1C332.74 78.19 342.03 78.25 351.32 78.25C360.61 78.25 369.9 78.2 379.19 78.13C388.48 78.07 397.77 77.48 407.06 77.48C416.35 77.48 425.65 77.84 434.94 77.84C444.23 77.84 453.52 77.71 462.81 77.66C472.1 77.62 481.39 77.63 490.68 77.56C499.97 77.49 509.26 75.12 518.56 75.12C527.85 75.12 537.14 75.4 546.43 75.72C555.72 76.03 565.01 77.9 574.3 77.94C583.59 77.97 592.88 77.99 602.18 77.99C611.47 77.99 620.76 77.74 630.05 77.45C639.34 77.15 648.63 75.08 657.92 75.08C667.21 75.08 676.5 77.11 685.79 77.48C695.09 77.85 704.38 78.15 713.67 78.21C722.96 78.28 732.25 78.32 741.54 78.32C750.83 78.32 760.12 78.02 769.41 77.73C778.7 77.44 788 76.1 797.29 76.1C806.58 76.1 815.87 77.08 825.16 77.58"/><circle cx="825.16" cy="77.58" r="4" fill="#ff9ebb" stroke="#eef9ff" stroke-width="2"/><path class="line" stroke="#85dcff" d="M16.84,87.01C26.13 88.24 35.42 90.71 44.71 90.71C54 90.71 63.3 89.75 72.59 88.72C81.88 87.68 91.17 82.61 100.46 81.61C109.75 80.6 119.04 79.7 128.33 79.7C137.62 79.7 146.91 80 156.21 80.31C165.5 80.63 174.79 82.09 184.08 82.44C193.37 82.78 202.66 83.12 211.95 83.12C221.24 83.12 230.53 81.9 239.82 81.9C249.12 81.9 258.41 82.32 267.7 82.98C276.99 83.63 286.28 89.95 295.57 94.23C304.86 98.51 314.15 109.17 323.44 109.17C332.74 109.17 342.03 95.01 351.32 92.57C360.61 90.13 369.9 88.65 379.19 87.87C388.48 87.09 397.77 86.44 407.06 86.31C416.35 86.18 425.65 86.23 434.94 86.08C444.23 85.94 453.52 83.25 462.81 82.31C472.1 81.36 481.39 80.02 490.68 80.02C499.97 80.02 509.26 80.29 518.56 80.6C527.85 80.91 537.14 82.27 546.43 82.9C555.72 83.53 565.01 84.51 574.3 84.51C583.59 84.51 592.88 83.1 602.18 82.65C611.47 82.2 620.76 81.6 630.05 81.6C639.34 81.6 648.63 82.39 657.92 82.89C667.21 83.38 676.5 83.64 685.79 84.63C695.09 85.61 704.38 90.55 713.67 94.35C722.96 98.16 732.25 108.2 741.54 108.2C750.83 108.2 760.12 104.69 769.41 102.05C778.7 99.41 788 93.93 797.29 90.92C806.58 87.91 815.87 85.86 825.16 83.33"/><circle cx="825.16" cy="83.33" r="4" fill="#85dcff" stroke="#eef9ff" stroke-width="2"/></g>
+        </g>
+      </svg>
+      <div class="ticks"><span>21:47:12</span><span>21:47:36</span><span>21:48:00</span></div>
+      <div class="legend"><span>↓ 下载</span><span>↑ 上传</span><span>示例数据</span></div>
+    </div>
+  </article>
+
+  <article class="scene reverse" id="quota">
+    <div class="words">
+      <div class="byline">02 <span>移动与热点</span></div>
+      <h2>还够发一份<br>300 MB 的文件吗？</h2>
+      <p>假设今天给热点留了 1 GB，Mac 已经用了 746.1 MB。还差 46.1 MB，等连上普通 Wi-Fi 再发更稳妥。</p>
+      <p>点开额度圆环就能调整每日预算。这里计算的是这台 Mac 的用量，套餐余额以运营商为准。</p>
+    </div>
+    <div class="specimen quota" role="img" aria-label="热点示例。今日额度 1 GB，已用 74.6%，还剩 253.9 MB。">
+      <div class="meter">
+        <svg viewBox="0 0 480 264" fill="none" aria-hidden="true">
+          <defs><linearGradient id="heat"><stop stop-color="#5298fc"/><stop offset=".5" stop-color="#88d7ff"/><stop offset="1" stop-color="#bcf0ff"/></linearGradient></defs>
+          <g stroke="#679fdd" opacity=".67"><path d="M10 245h15" stroke-width="2.5" transform="rotate(0.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(2.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(4.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(6.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(9.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(11.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(13.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(15.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(18.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(20.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(22.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(24.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(27.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(29.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(31.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(33.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(36.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(38.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(40.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(42.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(45.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(47.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(49.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(51.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(54.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(56.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(58.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(60.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(63.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(65.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(67.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(69.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(72.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(74.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(76.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(78.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(81.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(83.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(85.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(87.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(90.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(92.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(94.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(96.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(99.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(101.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(103.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(105.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(108.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(110.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(112.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(114.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(117.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(119.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(121.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(123.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(126.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(128.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(130.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(132.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(135.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(137.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(139.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(141.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(144.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(146.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(148.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(150.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(153.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(155.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(157.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(159.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(162.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(164.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(166.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(168.75 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(171.0 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(173.25 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(175.5 240 245)"/><path d="M10 245h7" stroke-width="1.4" transform="rotate(177.75 240 245)"/><path d="M10 245h15" stroke-width="2.5" transform="rotate(180.0 240 245)"/></g>
+          <path id="arc" d="M42 245 A198 198 0 0 1 438 245" pathLength="100" stroke="#1c3256" stroke-width="14"/>
+          <path d="M42 245 A198 198 0 0 1 438 245" pathLength="100" stroke="url(#heat)" stroke-width="14" stroke-dasharray="74.61 100" class="blue-arc"/>
+          <path d="M60 245 A180 180 0 0 1 420 245" stroke="#aacfff" stroke-opacity=".15" stroke-width="3"/>
+          <g transform="rotate(134.3 240 245)"><path d="M26 245H67" stroke="#ff96b4" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="245" r="8" fill="#ffc9dc" class="tip"/></g>
+        </svg>
+        <div class="balance"><span>今日剩余</span><strong>253.9</strong> MB</div>
+      </div>
+      <div class="meter-foot"><span>已用 74.6%</span><span>额度 1 GB</span></div>
+    </div>
+  </article>
+
+  <article class="scene" id="diagnosis">
+    <div class="words">
+      <div class="byline">03 <span>站点诊断</span></div>
+      <h2>三个入口都响应了，<br>怎么只有 60 分？</h2>
+      <p>三个入口都能连上。网页返回了 403，拒绝了这次匿名请求。另外两个入口分别要求认证、返回跳转。</p>
+      <p>遇到类似情况，先在浏览器里核对网页，再对照其他入口。站点评分只解释这次网络检查，无法判定账号权限。</p>
+    </div>
+    <div class="specimen check">
+      <div class="scorehead"><div><b>ChatGPT</b><small>站点诊断示例</small></div><div class="score">60 <small>/ 100</small></div></div>
+      <dl class="responses">
+        <div><dt>网页</dt><dd>175 ms</dd><dd>403　请求被拒</dd></div>
+        <div><dt>API</dt><dd>213 ms</dd><dd>401　需要认证</dd></div>
+        <div><dt>开发者平台</dt><dd>160 ms</dd><dd>302　重定向</dd></div>
+      </dl>
+      <details><summary>这 40 分扣在哪里？</summary><p>网页占 45 分，匿名请求被拒扣去其中的 80%，共 36 分。系统网卡和隧道路由并存，再扣 4 分，提示核对分流。其余两个入口在本次示例中没有扣分。</p></details>
+    </div>
+  </article>
+
+  <article class="scene reverse" id="wireless">
+    <div class="words">
+      <div class="byline">04 <span>Wi-Fi 空间测量</span></div>
+      <h2>换个座位开会，<br>会更稳吗？</h2>
+      <p>带着 Mac 在房间里走一圈，标出至少三个不在同一直线上的测点。示例里的 08 号位信号最强，适合优先复测。</p>
+      <p>再比较到网关的延迟、抖动和丢包。网面高度表示信号强弱，只估算测点围住的区域。外网速度还要单独验证。</p>
+    </div>
+    <div class="specimen field">
+      <div class="field-art"><img src="coverage-471.png" width="1340" height="830" loading="lazy" decoding="async" alt="十个实测位置的覆盖图示例，标号为测点，网面为估算值"></div>
+      <div class="field-key"><span>测点 08 <b>−44 dBm</b></span><span>测点 10 <b>−60 dBm</b></span></div>
+    </div>
+  </article>
+</section>
+
+<section class="guide" id="guide">
+  <div class="guide-title"><h2>读懂每一笔流量</h2><p>先确认时间和范围，再比较数字。</p></div>
+  <div class="guide-list">
+    <details><summary>微信用得最多，为什么 iCloud 的变化更大？</summary>
+      <p>点开示例中 15:00 到 16:00 的高峰，微信用了 596.6 MB，排第一，变化是「略高」。iCloud 云同步只用了 351.8 MB，变化却是「异常」。</p>
+      <p>排行看这一小时谁用得多，变化看每个应用和自己平时相比偏离了多少。想节约流量，先看微信。想知道今天哪里反常，先看 iCloud 的同步记录。</p>
+      <img class="hour-detail" loading="lazy" src="hour-471.png" width="1340" height="830" alt="15 时到 16 时的应用排行示例，微信用量第一，iCloud 相比以往变化更大">
+    </details>
+    <details><summary>网速和用量，应该看哪个？</summary>
+      <p>想知道现在传得有多快，先看每秒传了多少数据。今天用了多少，查累计用量。持续 10 秒的 5 MB/s 和持续 1 秒的 50 MB/s，都会用掉约 50 MB。要复盘一场会议，可以在历史查询里填入起止时间，逐分钟对照收发。</p>
+    </details>
+    <details><summary>为什么 VPN 用量不能再加到下载量里？</summary>
+      <p>下载和上传描述方向，VPN、代理、直连描述路径。一份通过隧道下载的文件会同时出现在两个视角里。点概览中的 VPN 盾牌，速率、累计用量和应用列表一起切换。转发和传输开销也会让网卡读数与已识别应用的合计出现差异。</p>
+    </details>
+    <details><summary>七日图上，浅蓝和斜纹各代表什么？</summary>
+      <p>单日用量每 15 分钟一格，七日图每小时一格。蓝色越浅，用量越高。斜纹表示缺少记录，这段时间的用量仍然未知。把指针放到应用上，就能看它自己的分布。</p>
+    </details>
+    <details><summary>什么样的上传会标成「值得注意」？</summary>
+      <p>同一个应用和自己比。用此前 7 天相同前后台状态的完整记录取中位数，计算倍数时最低按 1 MB。可比记录不足 3 天、漏采或当前刻钟还没结束时，暂不评级。</p>
+      <p>在一个完整刻钟内，后台发起的上传至少有 500 MB，且达到平时的 5 倍，才会出现最高档提示。它只在流量分析页出现，方便你自己核对同步或备份任务。</p>
+    </details>
+    <details><summary>哪些检测会访问网络？</summary>
+      <p>流量历史保存在 Mac 上。主动检测站点会联系目标站点和参考站。公网出口可选择通过 Cloudflare 核对。Wi-Fi 质量测量面向本地网关，设备观测需要已授权且兼容的路由器。应用更新和使用统计的连接见<a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全说明 ↗</a>。</p>
+    </details>
+  </div>
+</section>
 <section class="changelog" id="changes"><h2>4.7.1 新变化</h2><p>在 VPN 旁切换曲线。搜索只剩一个应用时，按回车直接查看它的用量和收发走势。</p><details><summary>查看本次与往期更新</summary><ul><li><b>概览与工具栏</b><span>修复顶部控件点击问题。曲线切换移到 VPN 右侧，中央保留合计、下载与上传。累计用量和流量路径上下对齐。</span></li><li><b>应用详情</b><span>在流量分析中点选应用，进入独立详情页。可从左侧切换应用，按 Esc 返回。搜索只剩一项时，按回车直达详情。</span></li><li><b>流量分析</b><span>调整分时用量和收发读数的间距。切换日期时优先绘制当前应用。七日热力图每行显示当天合计。</span></li><li><b>历史查询</b><span>起止日期与时间分列显示。按分钟对照收发趋势，点全机用量旁的刷新按钮重新查询。</span></li><li><b>VPN 与热点</b><span>隧道与热点排行显示应用占比。点按热点圆环或额度数字，直接查看今日额度和联网规则。</span></li><li><b>网络环境情报</b><span>评分和结论并排显示。对照出口、解析和站点实测结果，查看各项耗时和异常。</span></li><li><b>Wi-Fi 与安全</b><span>信号和噪声读数分列显示。并排核对无线连接与出口一致性。</span></li><li><b>欢迎页</b><span>双色曲线在两端渐隐，升级后可查看本次和往期更新。</span></li></ul><h3>4.7.0</h3><ul><li><b>应用速率</b><span>在概览悬停任一应用，浅色全机曲线留在原处。点按锁定应用，按 Esc 恢复总览。放大镜可展开搜索，定格后可前后回看。</span></li><li><b>用量与路径</b><span>来源应用默认显示今天，按 VPN 用量降序排列。近 3 小时的趋势每 15 分钟一格。点 Wi-Fi 旁的开关可单看隧道，点累计柱图可追查某个时段。</span></li><li><b>分时分析</b><span>单日连续展示 96 个时段，近 7 天按小时显示。蓝色越浅用量越高，斜纹代表缺测。悬停应用可对照路径和峰值。</span></li><li><b>顶部工具栏</b><span>在流量分析切换今天、昨天、近 7 天或自选时段。进入其他页面，中央控件随之切换。VPN 与代理、移动与热点共用一个入口。</span></li><li><b>Wi-Fi 实时与安全</b><span>在网络环境情报中查看信号、噪声、收发、信道和加密。展开流量详情查看错误，沿时间线回看掉线、恢复和接入点变化。部分读数需授权。</span></li><li><b>空间测量</b><span>带着 Mac 移动，标出至少三个不共线的测点，比较信号、延迟、抖动和丢包。三维图仅估算测点围成的范围，网关质量不代表外网速度。</span></li><li><b>设备与网关</b><span>可导入关联表核对设备数。已配对且支持相应能力的网关可提供设备收发、上线变化或临时优先保障。仅限获授权的网络。</span></li><li><b>站点与合规</b><span>对照 Claude、ChatGPT 和 Gemini 的响应、路由样本和计分依据。待核实项单独标示。系统设置与快照操作归入菜单。</span></li><li><b>查询与设置</b><span>记录完整时收起零值未确认路径，保留数据缺口提示。首次快照可展开。隐私开关集中在设置的隐私页。</span></li></ul></details></section>
-<section id="install" class="install">
-<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.7.1">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
+<section id="install" class="install"><svg class="echo" viewBox="0 0 1020 110" preserveAspectRatio="none" fill="none" aria-hidden="true"><path class="lift" d="M0 57Q85 60 129 54T211 61C260 75 275 12 322 36S386 77 418 43S479 9 512 42S558 76 603 55S659 36 713 56S803 43 865 53S951 56 1020 54" stroke="#8cd7ff" stroke-width="2.3"/><path class="fall" d="M0 68Q72 72 135 64T225 68C291 70 313 51 370 65S450 79 490 66S556 59 593 73S625 89 681 71S759 61 797 68S929 72 1020 63" stroke="#f199b4" stroke-width="2"/></svg>
+<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.1/FlowAt-4.7.1-Build78-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.7.1">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
 <div><h2>安装前须知</h2><p>本版采用本地临时签名，未经 Apple 公证，尚未提交 Mac App Store。请先核对来源和校验值。如系统拦截，请查看 <a href="https://support.apple.com/zh-cn/102445">Apple 安装说明 ↗</a>。</p><p class="note">流量历史保存在 Mac 上。应用会向 GitHub 检查更新。基础安装与版本统计默认开启，可在设置中关闭。公网出口核对可选用 Cloudflare，网段风险在本机比对。</p></div>
 </section>
 <footer><span>© 2026 Junyu Zhao</span><nav><a href="https://zhaojunyu.com/">作品集 ↗</a><a href="https://github.com/zjyart/FlowAt/issues">反馈问题 ↗</a></nav></footer>
 </main>
 <script>
-const buttons=[...document.querySelectorAll('button')],shots=[...document.querySelectorAll('figure img')],labels=[document.querySelector('figcaption').textContent,'只看经过 VPN 隧道的流量，速率、用量和来源应用同步切换。','七天按小时展开。蓝色越浅，用量越高。悬停应用，查看它的分布。','悬停分数与七段圆环，查看扣分依据。核对 DNS 路径、出口归属和授权清单。','Claude、ChatGPT、Gemini 各有一份网络评分。点开分数查看本次请求与扣分依据。','对照实时信号和噪声，查看信道、连接速率与加密方式。','用三个以上不共线的测点估算覆盖。图中高度表示信号强度，边界外不作推断。'];
+const buttons=[...document.querySelectorAll('#tour button')],shots=[...document.querySelectorAll('#tour img')],labels=[document.querySelector('figcaption').textContent,'只看经过 VPN 隧道的流量，速率、用量和来源应用同步切换。','七天按小时展开。蓝色越浅，用量越高。悬停应用，查看它的分布。','悬停分数与七段圆环，查看扣分依据。核对 DNS 路径、出口归属和授权清单。','Claude、ChatGPT、Gemini 各有一份网络评分。点开分数查看本次请求与扣分依据。','对照实时信号和噪声，查看信道、连接速率与加密方式。','用三个以上不共线的测点估算覆盖。图中高度表示信号强度，边界外不作推断。'];
 function select(i){buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);shots[j].classList.toggle('active',j===i);shots[j].setAttribute('aria-hidden',j!==i)});document.querySelector('figcaption').textContent=labels[i]}
 buttons.forEach((b,i)=>{b.onclick=()=>select(i);b.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const j=(i+(e.key==='ArrowRight'?1:buttons.length-1))%buttons.length;buttons[j].focus();select(j)}}});select(0)
+const rate = document.querySelector('.rate');
+const scopes = [...rate.querySelectorAll('[data-scope]')];
+for (const button of scopes) {
+  button.addEventListener('click', () => {
+    const focus = button.dataset.scope;
+    rate.dataset.focus = focus;
+    for (const b of scopes) b.setAttribute('aria-pressed', String(b === button));
+    rate.querySelector('.value').textContent = focus === 'app' ? '5.57' : '22.79';
+  });
+}
 </script>
 </html>
