@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「浮了」FlowAt · Mac 流量监测</title>
+<meta name="description" content="看清 Mac 上的网速、用量和流量路径，找出峰值背后的应用。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="buoy.png">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#060c20;color:#edf6ff;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color-scheme:dark}
+body,h1,h2,p,figure{margin:0}body{overflow-x:hidden;background:radial-gradient(ellipse 64% 54% at 50% 40%,#1745ab8c,transparent),linear-gradient(165deg,#091124,#0a163a 43%,#060c20 80%)}a{color:inherit;text-decoration:none}a:hover{color:#95ddff}
+header,footer,main{margin:auto;width:min(90%,1160px)}header,footer,.logo,.links,.get,.modes{display:flex;align-items:center}header,footer{justify-content:space-between}header{height:90px;position:relative;z-index:3}.logo{gap:11px;font-size:24px;font-weight:650;letter-spacing:-1px}.logo img{border-radius:25%;width:39px;box-shadow:0 5px 14px #0004}.links{gap:34px;font-size:14px;color:#c3d2ec}.links a:last-child{display:flex;align-items:center;gap:7px}
+.hero{position:relative;text-align:center;margin:62px auto 0}.hero small{color:#96c4ff;letter-spacing:2px;font-size:14px}.hero h1{font-size:clamp(40px,5.7vw,79px);line-height:1.24;letter-spacing:-.05em;font-weight:630;margin:16px auto 18px;text-shadow:0 6px 44px #3270fc55}.hero p{color:#bdcdeb;font-size:clamp(15px,1.47vw,20px)}.get{width:fit-content;margin:32px auto 12px;gap:9px;padding:12px 24px;border-radius:15px;color:#08132c;font-weight:630;background:linear-gradient(#fff,#d3e4fc);box-shadow:0 7px 36px #4487ff40,inset 0 1px #fff;transition:transform .24s}.get:hover{transform:translateY(-3px);color:#193da4}.note,figcaption,footer{font-size:13px;color:#99afcf}.hero .note{letter-spacing:.2px}
+.sea{position:absolute;top:115px;width:100vw;left:50%;transform:translateX(-50%);height:440px;pointer-events:none}.sea g{transform-origin:center;animation:swell 11s ease-in-out infinite alternate}.sea g+g{animation-delay:-6s}@keyframes swell{to{transform:translateY(17px) scaleY(.83)}}
+figure{position:relative;max-width:1020px;margin:62px auto 0;scroll-margin-top:30px}.screen{position:relative;aspect-ratio:1340/830;box-shadow:0 60px 110px -30px #0009,0 -12px 70px #236dff33;border-radius:clamp(10px,1.6vw,23px);overflow:hidden;background:#0a1128;outline:1px solid #a2d9ff35}.screen img{display:block;width:100%;position:absolute;inset:0;opacity:0;transition:opacity .36s}.screen img.active{opacity:1}
+.modes{gap:5px;justify-content:center;margin:32px auto 0;position:relative}button{cursor:pointer;font:inherit;font-weight:500;color:#adc1e0;background:transparent;border:none;padding:9px 20px;border-radius:10px;transition:.22s}button:hover{background:#9ecaff13;color:white}button[aria-pressed=true]{background:#224077;color:#f3faff;box-shadow:inset 0 1px 1px #badaff20}figcaption{margin:12px auto;text-align:center;font-size:15px;color:#bdcdeb}
+.install{margin:100px auto 80px;padding:58px 0 0;border-top:1px solid #bddbff20;display:grid;grid-template-columns:1fr 1fr;gap:9%}.install h2{font-size:clamp(27px,3vw,42px);letter-spacing:-.03em;margin:0 0 12px}.install p{color:#b5c8e6;margin:12px 0}.install a{color:#93d7ff}.install .note{margin-top:18px;line-height:1.9}.install nav{margin:24px 0;display:flex;gap:22px;font-size:14px}footer{padding:25px 0 40px;gap:14px;flex-wrap:wrap}footer nav{display:flex;gap:22px}
+@media(max-width:680px){header{height:72px}.logo{font-size:21px}.logo img{width:34px}.links{gap:17px;font-size:13px}.links a:first-child{display:none}.hero{margin-top:48px}.hero p{max-width:20em;margin:auto;text-wrap:balance}.hero h1{font-size:clamp(32px,9.3vw,50px)}.sea{top:141px;height:240px}.get{margin-top:25px}.modes{margin-top:21px;gap:0}button{font-size:13px;padding:8px 11px}figcaption{font-size:13px;min-height:44px}.install{grid-template-columns:1fr;gap:30px;margin:48px 0 20px;padding-top:36px}figure{margin-top:48px}.install p{font-size:15px}.install .note{font-size:13px}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<header><a class="logo" href="./"><img src="buoy.png" alt="">FlowAt</a><nav class="links"><a href="#tour">界面预览</a><a href="#install">安装指引</a><a href="https://github.com/zjyart/FlowAt">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<svg aria-hidden="true" class="sea" viewBox="0 0 1500 440" preserveAspectRatio="none" fill="none"><defs>
+<linearGradient id="a"><stop stop-color="#61c4ff"/><stop offset=".35" stop-color="#4274ff" stop-opacity="0"/><stop offset=".65" stop-color="#4274ff" stop-opacity="0"/><stop offset="1" stop-color="#5fe3ff"/></linearGradient>
+<linearGradient id="b"><stop stop-color="#7875ff"/><stop offset=".34" stop-color="#ed8dc6" stop-opacity="0"/><stop offset=".7" stop-color="#ff874e" stop-opacity="0"/><stop offset="1" stop-color="#ff956d"/></linearGradient>
+<filter id="glow" x="-25%" y="-100%" width="150%" height="300%"><feGaussianBlur stdDeviation="19"/></filter>
+<path id="wave" d="M-25 110C125 68 124 280 243 173S392 210 500 245H1000C1252 350 1252 35 1372 130S1465 120 1525 78"/></defs>
+<g stroke="url(#a)"><use href="#wave" stroke-width="33" filter="url(#glow)" opacity=".34"/><use href="#wave" stroke-width="3"/><use href="#wave" y="7" opacity=".25"/></g>
+<g stroke="url(#b)"><path d="M-25 172Q73 285 217 193T550 310H1000C1250 194 1290 297 1550 116" stroke-width="2.5"/></g></svg>
+<small>「浮了」 FOR MAC</small>
+<h1>看清每一次流量起伏</h1>
+<p>点一下用量高峰，看看哪些应用在联网。</p>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.6.2/FlowAt-4.6.2-Build58-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.6.2 · Apple 芯片 · macOS 13 及以上</div>
+</section>
+<figure id="tour">
+<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-462.png"><img alt="隧道筛选，使用示例数据" src="tunnel-462.png"><img alt="用量分析，使用示例数据" src="analysis-462.png"><img alt="网络环境，使用示例数据" src="environment-462.png"></div>
+<div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button></div>
+<figcaption aria-live="polite">上行、下行和每小时用量，一眼看清。图中为示例数据。</figcaption>
+</figure>
+<section id="install" class="install">
+<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>升级前先退出旧版。用量历史会保留，新版首次打开时会介绍这次更新。</p><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.6.2">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
+<div><h2>安装前须知</h2><p>本版采用本地临时签名，未经 Apple 公证，尚未提交 Mac App Store。请先核对来源和校验值。如系统拦截，请查看 <a href="https://support.apple.com/zh-cn/102445">Apple 安装说明 ↗</a>。</p><p class="note">流量历史保存在 Mac 上。应用会向 GitHub 检查更新。基础安装与版本统计默认开启，可在设置中关闭。公网出口核对可选用 Cloudflare，网段风险在本机比对。</p></div>
+</section>
+<footer><span>© 2026 Junyu Zhao</span><nav><a href="https://zhaojunyu.com/">作品集 ↗</a><a href="https://github.com/zjyart/FlowAt/issues">反馈问题 ↗</a></nav></footer>
+</main>
+<script>
+const buttons=[...document.querySelectorAll('button')],shots=[...document.querySelectorAll('figure img')],labels=[document.querySelector('figcaption').textContent,'只看经过 VPN 隧道的流量，速率、用量和来源应用同步切换。','选中一段时间，沿着色带查看隧道、代理和直连分别对应哪些应用。','对照 IPv4、IPv6 和 DNS 路径。评分只反映本机能核实的配置。'];
+function select(i){buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);shots[j].classList.toggle('active',j===i);shots[j].setAttribute('aria-hidden',j!==i)});document.querySelector('figcaption').textContent=labels[i]}
+buttons.forEach((b,i)=>{b.onclick=()=>select(i);b.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const j=(i+(e.key==='ArrowRight'?1:3))%4;buttons[j].focus();select(j)}}});select(0)
+</script>
+</html>
