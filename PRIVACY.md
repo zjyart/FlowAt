@@ -1,6 +1,6 @@
 # 「浮了」 FlowAt 的隐私、安全与使用说明
 
-适用于 4.7.2 Build 79 内测版，更新于 2026 年 12 月 21 日。项目由 zjyart（https://github.com/zjyart） 维护。开发者网站为 zhaojunyu.com（https://zhaojunyu.com/）。使用前请先阅读本文。
+适用于 4.7.3 Build 88 内测版，更新于 2026 年 12 月 21 日。项目由 zjyart（https://github.com/zjyart） 维护。开发者网站为 zhaojunyu.com（https://zhaojunyu.com/）。使用前请先阅读本文。
 
 - AI 站点分在本机按各入口响应、耗时、TLS 和系统路由、DNS 样本计算，未核实的地区与账号权限不计分。三站对照需单独确认，依次检测 Claude、ChatGPT 和 Gemini。评分不会上传或写入快照。
 
