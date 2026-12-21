@@ -1,0 +1,2 @@
+6c82a75a4928bd2787be0073fb5f1d8ecab9a8ceb16f3940292f383bd187dbe5  FlowAt-4.7.2-Build79-arm64.dmg
+65a44301df0cc13cfc9e0835aaa9b1f7adcfbe36facd1edefd464d0e43104f65  FlowAt-4.7.2-Build79-arm64.zip
