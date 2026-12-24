@@ -1,6 +1,6 @@
 # 「浮了」 FlowAt 的隐私、安全与使用说明
 
-适用于 4.7.6 Build 133 内测版，更新于 2026 年 12 月 24 日。项目由 zjyart（https://github.com/zjyart） 维护。开发者网站为 zhaojunyu.com（https://zhaojunyu.com/）。使用前请先阅读本文。
+适用于 4.7.8 Build 135 内测版，更新于 2026 年 12 月 24 日。项目由 zjyart（https://github.com/zjyart） 维护。开发者网站为 zhaojunyu.com（https://zhaojunyu.com/）。使用前请先阅读本文。
 
 - AI 站点分在本机按各入口响应、耗时、TLS 和系统路由、DNS 样本计算，未核实的地区与账号权限不计分。三站对照需单独确认，依次检测 Claude、ChatGPT 和 Gemini。评分不会上传或写入快照。
 
@@ -22,7 +22,7 @@
 | 功能 | 接收方与用途 | 控制方式 |
 | --- | --- | --- |
 | 安装与版本统计 | 通过 HTTPS 访问 zhaojunyu.com/flowat/check-in.php，核对服务后发送随机安装编号、版本、构建号，统计各版本活跃安装数。仅站点管理员可登录后台查看 | 默认开启，可在「设置 → 隐私」关闭。关闭不影响监测 |
-| 检查更新 | 启动时及运行期间约每 6 小时向 api.github.com 查询公开发布版本，唤醒时距上次成功检查满一小时会补查。检查未成功时约每 15 分钟重试。请求不含安装编号与流量数据 | 可手动检查。选择下载后向 zjyart.github.io 请求签名清单，从 GitHub Releases 及 release-assets.githubusercontent.com 下载更新包。校验通过并确认后安装。旧版及压缩包保留在 ~/Library/Application Support/FlowAt Updates/ |
+| 检查更新 | 启动时及运行期间约每 6 小时向 api.github.com 查询公开发布版本。接口限流或不可用时会改查 zjyart.github.io 上的更新清单。唤醒时距上次成功检查满一小时会补查。检查未成功时约每 15 分钟重试。请求不含安装编号与流量数据 | 可手动检查。选择下载后向 zjyart.github.io 请求签名清单，从 GitHub Releases 及 release-assets.githubusercontent.com 下载更新包。校验通过并确认后安装。旧版及压缩包保留在 ~/Library/Application Support/FlowAt Updates/ |
 | 站点检测 | 选择服务并确认后，仅对所选组和两个参考站发送 HTTPS HEAD。Claude 组包括 claude.ai、api.anthropic.com、platform.claude.com、console.anthropic.com。ChatGPT 组包括 chatgpt.com、api.openai.com、platform.openai.com。Gemini 组包括 gemini.google.com、aistudio.google.com、generativelanguage.googleapis.com。GitHub 组包括 github.com、api.github.com。参考站为 www.apple.com 和 www.google.com。Claude 和 GitHub 另以 HTTPS GET 请求 status.claude.com 或 www.githubstatus.com 的公开状态摘要。「核对两站」单独请求 cloudflare.com 和 checkip.amazonaws.com 回显出口。结果只在内存中比对，重新读取本机时重置。 | 手动确认，站点可见出口 IP 和时间，不发送账号或登录凭据 |
 | 公网出口核对 | Cloudflare 诊断响应，见上文。服务方按其隐私政策（https://www.cloudflare.com/privacypolicy/）处理请求 | 手动单次，或另行开启自动核对（默认关闭）。自动模式在启动、打开菜单栏、网络变化及约五分钟刷新时请求。失败时显示本机接口 |
 | 连接质量 | 用户启动后，通过系统 DNS 解析 www.apple.com 并发起 HTTPS HEAD 请求，测量响应耗时 | 用户主动启动，可以停止 |
