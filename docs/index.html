@@ -160,11 +160,11 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
 <small>「浮了」 FOR MAC</small>
 <h1>看清每一次流量起伏</h1>
 <p>点一下用量高峰，看看哪些应用在联网。</p>
-<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.4/FlowAt-4.7.4-Build129-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
-<div class="note">4.7.4 内测 · Apple 芯片 · macOS 13 及以上</div>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.5/FlowAt-4.7.5-Build132-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.7.5 内测 · Apple 芯片 · macOS 13 及以上</div>
 </section>
 <figure id="tour">
-<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-474.png"><img alt="隧道筛选，使用示例数据" src="tunnel-474.png"><img alt="用量分析，使用示例数据" src="analysis-474.png"><img alt="网络环境，使用示例数据" src="environment-474.png"><img alt="站点评分，使用示例数据" src="services-474.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-474.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-474.png"></div>
+<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-475.png"><img alt="隧道筛选，使用示例数据" src="tunnel-475.png"><img alt="用量分析，使用示例数据" src="analysis-475.png"><img alt="网络环境，使用示例数据" src="environment-475.png"><img alt="站点评分，使用示例数据" src="services-475.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-475.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-475.png"></div>
 <div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button><button aria-pressed="false">AI 站点评分</button><button aria-pressed="false">Wi-Fi</button><button aria-pressed="false">空间测量</button></div>
 <figcaption aria-live="polite">上行、下行和每小时用量，一眼看清。图中为示例数据。</figcaption>
 </figure>
@@ -248,7 +248,7 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
       <p>再比较到网关的延迟、抖动和丢包。在俯视图移动指针，邻近的蜂巢格会一起亮起。覆盖质量只在测点围住的区域内估算。外网速度还要单独验证。</p>
     </div>
     <div class="specimen field">
-      <div class="field-art"><img src="coverage-474.png" width="980" height="620" loading="lazy" decoding="async" alt="十个实测位置的覆盖图示例，标号为测点，蜂巢格表示质量分布"></div>
+      <div class="field-art"><img src="coverage-475.png" width="980" height="620" loading="lazy" decoding="async" alt="十个实测位置的覆盖图示例，标号为测点，蜂巢格表示质量分布"></div>
       <div class="field-key"><span>测点 08 <b>−44 dBm</b></span><span>测点 10 <b>−60 dBm</b></span></div>
     </div>
   </article>
@@ -260,7 +260,7 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
     <details><summary>哪款应用占了这一小时的大半流量？</summary>
       <p>指向示例中 15:00 到 16:00 的高峰，微信用了 596.6 MB，占这一小时的 57.6%。iCloud 云同步用了 351.8 MB，占 34.0%。</p>
       <p>右侧的时段用量和占比会跟随指针变化。移开指针后，再看全天用量与平时相比有哪些变化。</p>
-      <img class="hour-detail" loading="lazy" src="hour-474.png" width="980" height="620" alt="15 时到 16 时的应用排行示例，微信占 57.6%，iCloud 云同步占 34.0%">
+      <img class="hour-detail" loading="lazy" src="hour-475.png" width="980" height="620" alt="15 时到 16 时的应用排行示例，微信占 57.6%，iCloud 云同步占 34.0%">
     </details>
     <details><summary>网速和用量，应该看哪个？</summary>
       <p>想知道现在传得有多快，先看每秒传了多少数据。今天用了多少，查累计用量。持续 10 秒的 5 MB/s 和持续 1 秒的 50 MB/s，都会用掉约 50 MB。要复盘一场会议，可以在历史查询里填入起止时间，逐分钟对照收发。</p>
@@ -280,7 +280,8 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
     </details>
   </div>
 </section>
-<section class="changelog" id="changes"><h2>4.7.4 累计更新</h2><p>默认小窗仍为 980 × 620。把窗口拉高，概览会显示更多应用。想知道某个时段的用量来自哪里，可以沿流量构成图找到应用，或打开用量日历回看。</p><details><summary>逐版查看更新　4.5.0 至 4.7.4</summary>
+<section class="changelog" id="changes"><h2>4.7.5 累计更新</h2><p>在「设置 → 外观」中选择「FlowAt 视觉」或「经典」。在概览里，指向应用对照网速，单击查看流量路径。</p><details><summary>逐版查看更新　4.5.0 至 4.7.5</summary>
+<h3>4.7.4 → 4.7.5</h3><ul><li><b>整体样式</b><span>在「设置 → 外观」选择「FlowAt 视觉」或「经典」。切换页面和重新打开窗口时沿用所选样式。</span></li><li><b>概览</b><span>修复来源应用列表偶尔空白、行错位和切页时闪回旧布局的问题。默认窗口仍为 980 × 620。</span></li><li><b>应用路径</b><span>悬停预览速率与路径，单击应用行直接查看明细。进度条不再出现两道扫光。</span></li><li><b>页面切换</b><span>返回概览时复用已有列表。连续切换页面或查询时，跳过已失效的排队请求，避免旧结果覆盖当前页面。</span></li><li><b>流量分析</b><span>先计算当前时段的变化评级，切换日期时按需补算。大批量记录在后台整理后交给界面。</span></li><li><b>历史查询</b><span>整日查询直接读取每日总量，省去无关的应用排行计算。按小时查询利用已有时间索引。</span></li></ul>
 <h3>4.7.3 → 4.7.4</h3><ul><li><b>窗口与排版</b><span>默认仍为 980 × 620。拉高窗口可看到更多应用和明细，拉宽时图表与列表分别调整。</span></li><li><b>概览</b><span>全机速率和隧道占比的高亮跟随曲线与圆弧。来源应用按可用高度排布，累计用量随空间补充收发趋势。</span></li><li><b>流量分析</b><span>从流量构成沿色带查看对应应用，分时选区同步更新排行。可在今天、昨天、近七天和近 30 天之间切换。</span></li><li><b>用量日历</b><span>按月份和星期查找用量集中的日期，保留七日分时热力图。</span></li><li><b>应用与历史</b><span>在原表展开应用流量明细。应用详情突出分时读数，历史查询把时间范围和结果并排显示。</span></li><li><b>VPN 与代理</b><span>默认展示逐层图，其他图形可从菜单切换。指向路径时突出对应层，数字保持原位。</span></li><li><b>移动与热点</b><span>并排核对今日额度和应用联网情况，用更紧凑的分格查看已用比例。</span></li><li><b>网络身份</b><span>评分放在左侧，就近展开扣分明细，在出口区域核对 IP 或查看 DNS 观测。</span></li><li><b>站点诊断</b><span>按检测结果呈现排查重点，可核对多端出口、对比复测结果并查看计分依据。</span></li><li><b>Wi-Fi 实时</b><span>主图优先使用增加的空间。信号、噪声和接入点读数对齐，流量详情与接入点信息可在原页查看。</span></li><li><b>空间与设备</b><span>测量图用统一色阶区分覆盖强弱。调整设备优先、安全检查和连接记录的布局，设备优先仍需授权网关支持。</span></li><li><b>菜单栏</b><span>收发速率上下排列，热点时突出剩余额度，区分空闲、断网和暂停监测状态。</span></li><li><b>设置与更新</b><span>固定通用、外观和隐私三个标签，数据管理归入通用。下载窗口分开显示本次更新、历史内容和安装信息。</span></li><li><b>交互与显示</b><span>改善快速移过应用和图表时的响应，修正部分圆点拉伸、文字挤压和列错位。</span></li></ul>
 <h3>4.7.2 → 4.7.3</h3><ul><li><b>小窗与概览</b><span>以 980 × 620 为基准，放大时保留图表、文字与工具栏的相对位置。各页共用同一套窗口边距。</span></li><li><b>流量分析</b><span>沿隧道、代理或直连的色带移动，亮光跟随指针，便于从路径追到应用。</span></li><li><b>VPN 与代理</b><span>调整半弧、路径和收发视图的读数间距。逐层图两端渐隐，指向任一层，线条亮起，数字留在原位。</span></li><li><b>移动与热点</b><span>暖色圆点标出已用比例。点额度环打开今日额度，指向任意一格，邻格的光逐渐减弱。</span></li><li><b>网络环境情报</b><span>分流图保留从左到右的走向，在右侧用颜色区分来源。站点评分的弧光在末端淡出，圆点标出分数。</span></li><li><b>Wi-Fi 实时</b><span>信号分布用圆点和频次表示。指向信道时，光只沿占用条移动。</span></li><li><b>空间测量</b><span>在蜂巢图上移动，和当前格相邻的格子一起提亮，便于对照测点间的估算覆盖。</span></li><li><b>设备优先</b><span>用阶梯图标出关联设备数量的变化，指向采样点查看时间和台数。</span></li><li><b>连接记录</b><span>用柱高对比各次信道占用，保留峰值和起止时间。移到柱上可查看信道和占用比例。</span></li><li><b>欢迎与设置</b><span>恢复欢迎页的白色主按钮，调整设置项的选中底色和悬停范围。</span></li></ul>
 <h3>4.7.1 → 4.7.2</h3><ul><li><b>概览</b><span>全机速率图加宽，累计用量和流量路径留在右侧。指向某个应用，右侧会显示它分别占 VPN、代理和直连流量的百分比。</span></li><li><b>来源应用</b><span>点「近 3 小时」可在细线和点柱之间切换。应用行之间留白，路径色带用细缝区分。</span></li><li><b>分时用量</b><span>在单日全天曲线上移动指针，左侧保留全天总量，右下方显示该小时每个应用的下载、上传、用量和占比。刚经过的小时格会逐渐淡出。</span></li><li><b>曲线与柱图</b><span>分时曲线可切换「潮光层流」和「潮光折射」。累计用量和分时柱图突出柱顶。指向概览中的累计柱图时，读数显示在固定位置。</span></li><li><b>应用详情</b><span>左侧应用列表收窄，给收发曲线留出更多空间。指向曲线可定位分时明细，指向明细行也能在曲线上找到对应时段。各条路径的用量并列显示。</span></li><li><b>历史查询</b><span>收发曲线沿用与应用详情一致的折射效果。各条路径的用量条在末端提亮，便于比较长度。</span></li><li><b>VPN 与代理</b><span>在图旁切换四种视图。用半弧比较路径占比，用色带看流量去向，用收发图对照下载与上传，用逐层图从应用总量追到隧道用量和排名第一的应用。</span></li><li><b>热点与今日额度</b><span>热点额度环可选连续弧面或 20 格。今日额度分四组，每组五格，一组对应全天额度的四分之一。</span></li><li><b>网络分流</b><span>在分流带、半弧和接口双环之间切换，核对 IPv4、IPv6 和 DNS 分别经过哪些接口。色带的宽度表示本机路由样本数。要查看用量，请前往「VPN 与代理」。</span></li><li><b>站点诊断</b><span>用弧面刻度呈现站点评分，在耗时条末端标出各入口的响应时间，方便找出响应最慢的入口。</span></li><li><b>Wi-Fi 实时</b><span>信号分布改用圆点。移到蓝色信噪比时间带上，读数固定显示，附近的有效样本同步亮起。信道占用改用连续色带，设备数量变化突出柱顶。</span></li><li><b>空间测量</b><span>在俯视图中用蜂巢格对照各测点周围的估算质量。只在测点围成的范围内着色，边界外保留空白。</span></li></ul>
@@ -295,7 +296,7 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
 <h3>4.5.0 → 4.5.1</h3><ul><li><b>欢迎与用量</b><span>欢迎页介绍常用功能。点选累计用量柱可进入对应时段，指向应用时可以对照流量路径与分时曲线。</span></li><li><b>出口核对</b><span>早期版本加入公网地址检查与隐藏选项。当前版默认在本机检查，联网核对由用户选择。</span></li></ul>
 </details></section>
 <section id="install" class="install"><svg class="echo" viewBox="0 0 1020 110" preserveAspectRatio="none" fill="none" aria-hidden="true"><path class="lift" d="M0 57Q85 60 129 54T211 61C260 75 275 12 322 36S386 77 418 43S479 9 512 42S558 76 603 55S659 36 713 56S803 43 865 53S951 56 1020 54" stroke="#8cd7ff" stroke-width="2.3"/><path class="fall" d="M0 68Q72 72 135 64T225 68C291 70 313 51 370 65S450 79 490 66S556 59 593 73S625 89 681 71S759 61 797 68S929 72 1020 63" stroke="#f199b4" stroke-width="2"/></svg>
-<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.4/FlowAt-4.7.4-Build129-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.7.4">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
+<div><h2>把浮标放进菜单栏</h2><p>打开 DMG，沿箭头将 FlowAt 拖入「应用程序」。从那里打开，主窗口和菜单栏小工具会一起启动。</p><p>4.6.2 及更早版本需手动安装这一次。今后点「下载更新」，通过校验后选择「安装并重新打开」。</p><a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.5/FlowAt-4.7.5-Build132-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a><nav><a href="https://github.com/zjyart/FlowAt/releases/tag/v4.7.5">版本与校验值 ↗</a><a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全 ↗</a></nav></div>
 <div><h2>安装前须知</h2><p>本版采用本地临时签名，未经 Apple 公证，尚未提交 Mac App Store。请先核对来源和校验值。如系统拦截，请查看 <a href="https://support.apple.com/zh-cn/102445">Apple 安装说明 ↗</a>。</p><p class="note">流量历史保存在 Mac 上。应用会向 GitHub 检查更新。基础安装与版本统计默认开启，可在设置中关闭。公网出口核对可选用 Cloudflare，网段风险在本机比对。</p></div>
 </section>
 <footer><span>© 2026 Junyu Zhao</span><nav><a href="https://zhaojunyu.com/">作品集 ↗</a><a href="https://github.com/zjyart/FlowAt/issues">反馈问题 ↗</a></nav></footer>
