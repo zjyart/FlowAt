@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/flowat.svg" width="88" alt="「浮了」的浮标图标"></p>
-<h1 align="center">「浮了」 · FlowAt</h1>
+<p align="center"><img src="docs/flowat-icon.png" width="88" alt="FlowAt 应用图标"></p>
+<h1 align="center">FlowAt</h1>
 <p align="center">在 Mac 上看实时网速，点一下用量高峰，就能查到哪些应用在传输。</p>
 <p align="center"><b>4.7.8 · Build 135</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.8/FlowAt-4.7.8-Build135-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">界面展示</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.8/FlowAt-4.7.8-Build135-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.7.8-Build135.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.8/FlowAt-4.7.8-Build135-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">软件官方网站</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.8/FlowAt-4.7.8-Build135-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.7.8-Build135.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
 
 本版尚未提交 Mac App Store。更新后首次启动会显示更新提示。本内测版使用本地临时签名，未经 Apple 公证。安装前请核对来源，并阅读下方的安装步骤和[数据说明](PRIVACY.md)。仓库提供闭源应用安装包和使用文档。
 
