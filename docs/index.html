@@ -160,11 +160,11 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
 <small>FlowAt FOR MAC</small>
 <h1>看清每一次流量起伏</h1>
 <p>点一下用量高峰，看看哪些应用在联网。</p>
-<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.8/FlowAt-4.7.8-Build135-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
-<div class="note">4.7.8 内测 · Apple 芯片 · macOS 13 及以上</div>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.7.9/FlowAt-4.7.9-Build136-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.7.9 内测 · Apple 芯片 · macOS 13 及以上</div>
 </section>
 <figure id="tour">
-<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-475.png"><img alt="隧道筛选，使用示例数据" src="tunnel-475.png"><img alt="用量分析，使用示例数据" src="analysis-475.png"><img alt="网络环境，使用示例数据" src="environment-475.png"><img alt="站点评分，使用示例数据" src="services-475.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-475.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-475.png"></div>
+<div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-479.png"><img alt="隧道筛选，使用示例数据" src="tunnel-475.png"><img alt="用量分析，使用示例数据" src="analysis-475.png"><img alt="网络环境，使用示例数据" src="environment-479.png"><img alt="站点评分，使用示例数据" src="services-479.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-479.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-479.png"></div>
 <div class="modes" role="group" aria-label="切换界面示例"><button aria-pressed="true">概览</button><button aria-pressed="false">VPN 隧道</button><button aria-pressed="false">流量分析</button><button aria-pressed="false">网络环境</button><button aria-pressed="false">AI 站点评分</button><button aria-pressed="false">Wi-Fi</button><button aria-pressed="false">空间测量</button></div>
 <figcaption aria-live="polite">上行、下行和每小时用量，一眼看清。图中为示例数据。</figcaption>
 </figure>
@@ -248,7 +248,7 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
       <p>再比较到网关的延迟、抖动和丢包。在俯视图移动指针，邻近的蜂巢格会一起亮起。覆盖质量只在测点围住的区域内估算。外网速度还要单独验证。</p>
     </div>
     <div class="specimen field">
-      <div class="field-art"><img src="coverage-475.png" width="980" height="620" loading="lazy" decoding="async" alt="十个实测位置的覆盖图示例，标号为测点，蜂巢格表示质量分布"></div>
+      <div class="field-art"><img src="coverage-479.png" width="980" height="620" loading="lazy" decoding="async" alt="十个实测位置的覆盖图示例，标号为测点，蜂巢格表示质量分布"></div>
       <div class="field-key"><span>测点 08 <b>−44 dBm</b></span><span>测点 10 <b>−60 dBm</b></span></div>
     </div>
   </article>
@@ -276,11 +276,12 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
       <p>在一个完整刻钟内，后台发起的上传至少有 500 MB，且达到平时的 5 倍，才会出现最高档提示。它只在流量分析页出现，方便你自己核对同步或备份任务。</p>
     </details>
     <details><summary>哪些检测会访问网络？</summary>
-      <p>流量历史保存在 Mac 上。主动检测站点会联系目标站点和参考站。公网出口可选择通过 Cloudflare 核对。Wi-Fi 质量测量面向本地网关，设备观测需要已授权且兼容的路由器。应用更新和使用统计的连接见<a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全说明 ↗</a>。</p>
+      <p>流量历史保存在 Mac 上。主动检测站点会联系目标站点和参考站。公网出口可选择通过 Cloudflare 核对。Wi-Fi 质量测量面向本地网关，设备带宽观测只读取授权网关的数据。网络身份与 Wi-Fi 安全检查保留检测依据，系统 DNS 地址在 macOS 网络设置中编辑。应用更新和使用统计的连接见<a href="https://github.com/zjyart/FlowAt/blob/main/PRIVACY.md">隐私与安全说明 ↗</a>。</p>
     </details>
   </div>
 </section>
-<section class="changelog" id="changes"><h2>4.7.8 累计更新</h2><p>流量历史会标出采样可能重叠的时段。快速切换页面或查看应用排行时，读数跟随当前选择。检查更新时可自动改用官网。</p><details><summary>逐版查看更新　4.5.0 至 4.7.8</summary>
+<section class="changelog" id="changes"><h2>4.7.9 累计更新</h2><p>在热点额度旁查看今天的下载和上传。Wi-Fi 设备观测保留只读数据，空间测量统一用蜂巢图。网络身份、Wi-Fi 和站点诊断集中显示检测结果。</p><details><summary>逐版查看更新　4.5.0 至 4.7.9</summary>
+<h3>4.7.8 → 4.7.9</h3><ul><li><b>移动与热点</b><span>额度旁显示今日热点收发量。保留用量提醒和应用排行，移除当前内测版无法执行的联网规则编辑，旧规则留在本机。</span></li><li><b>设备观测</b><span>保留授权网关的设备数量、带宽和上线变化。需要调整优先级时，请在路由器端设置。</span></li><li><b>空间测量</b><span>保留测点、轮次与二维蜂巢图。按色标比较信号、信噪比和网关质量，取消三维旋转。</span></li><li><b>网络环境</b><span>移除合规自查页及手动勾选。在网络身份的评分明细和 Wi-Fi 安全检查中查看检测依据。</span></li><li><b>系统 DNS</b><span>继续查看解析路径和耗时。新增或修改地址请前往 macOS 网络设置，旧版备份与当前配置匹配时仍可恢复。</span></li><li><b>VPN 与代理</b><span>保留隧道、代理入口和应用排行，停止通过 Mihomo 控制接口按域名统计用量。站点诊断仍可使用。</span></li></ul>
 <h3>4.7.7 → 4.7.8</h3><ul><li><b>流量记录</b><span>只允许一个新版进程写入流量记录。检测到运行中的旧版时，会提示先退出。</span></li><li><b>历史查询</b><span>标出采样可能重叠的时段，显示的活跃时长不超过查询区间。保留原始用量，不按时长推算或扣减流量。</span></li><li><b>概览</b><span>快速移过来源应用时，应用名称、用量和路径条留在原位。仪表显示应用内的隧道占比，路径下方显示该应用占整条路径的份额。</span></li><li><b>页面切换</b><span>进入流量分析时先显示图表和排行的加载状态。来回切页时，过期的查询结果和工具栏操作不再影响当前页。</span></li><li><b>应用排行</b><span>悬停或用键盘聚焦变化评级，可对照时间、基准和差值。采样重叠或基准不足时显示「待核实」。</span></li><li><b>VPN 与代理</b><span>指向不同应用时，图表名称和用量同步切换。半弧图为较长的读数留出空间。</span></li><li><b>网络身份</b><span>合规自查区分已核实与未评估的地址族。展开评分明细时遮住下方图表，避免文字叠在一起。</span></li><li><b>站点诊断</b><span>单站检测与三站对照共用确认面板。区分网站根路径返回 404 和连接不匹配，说明评分代表入口连通性。</span></li><li><b>Wi-Fi 实时</b><span>各图统一展示最近 60 秒。只有一个样本时显示一个点，采样中断的时段留空。</span></li><li><b>移动与热点</b><span>额度归零时，圆点回到起点。没有应用记录时，显示当前分类和采样状态。</span></li></ul>
 <h3>4.7.6 → 4.7.7</h3><ul><li><b>软件更新</b><span>GitHub 接口限流或暂时无法连接时，自动从官网获取版本信息。</span></li><li><b>重试检查</b><span>限流期间直接查询官网。网络暂时不可用时，保留上次发现的更新。</span></li></ul>
 <h3>4.7.5 → 4.7.6</h3><ul><li><b>经典 · 用量日历</b><span>恢复完整的年度网格，每个月的标题与下方日期对齐。</span></li><li><b>近 30 天</b><span>在经典小窗中拉开时间刻度与热力图的间距，避免标签重叠。</span></li><li><b>流量构成</b><span>经典样式的路径色带在图表内收尾，避免覆盖右侧的应用图标和名称。</span></li></ul>
