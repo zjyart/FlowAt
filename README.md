@@ -1,16 +1,22 @@
 <p align="center"><img src="docs/flowat.svg" width="88" alt="「浮了」的浮标图标"></p>
 <h1 align="center">「浮了」 · FlowAt</h1>
 <p align="center">在 Mac 上看实时网速，点一下用量高峰，就能查到哪些应用在传输。</p>
-<p align="center"><b>4.7.5 · Build 132</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.5/FlowAt-4.7.5-Build132-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">界面展示</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.5/FlowAt-4.7.5-Build132-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.7.5-Build132.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
+<p align="center"><b>4.7.6 · Build 133</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.6/FlowAt-4.7.6-Build133-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">界面展示</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.7.6/FlowAt-4.7.6-Build133-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.7.6-Build133.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
 
 本版尚未提交 Mac App Store。更新后首次启动会显示更新提示。本内测版使用本地临时签名，未经 Apple 公证。安装前请核对来源，并阅读下方的安装步骤和[数据说明](PRIVACY.md)。仓库提供闭源应用安装包和使用文档。
 
 ![概览的双向网速曲线、累计用量和来源应用，使用示例数据](docs/overview-475.png)
 
-## 4.7.5 累计更新
+## 4.7.6 累计更新
 
-在「设置 → 外观」中选择「FlowAt 视觉」或「经典」。在概览里，指向应用对照网速，单击查看流量路径。
+在「设置 → 外观」中选择「FlowAt 视觉」或「经典」。经典样式已修复用量日历、近 30 天的时间刻度和应用排行的色带。
+
+### 4.7.5 → 4.7.6
+
+- 经典 · 用量日历｜恢复完整的年度网格，每个月的标题与下方日期对齐。
+- 近 30 天｜在经典小窗中拉开时间刻度与热力图的间距，避免标签重叠。
+- 流量构成｜经典样式的路径色带在图表内收尾，避免覆盖右侧的应用图标和名称。
 
 ### 4.7.4 → 4.7.5
 
@@ -181,7 +187,7 @@
 
 ## 安装和升级
 
-1. 下载 DMG，核对[文件校验值](SHA256-4.7.5-Build132.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
+1. 下载 DMG，核对[文件校验值](SHA256-4.7.6-Build133.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
 2. 打开磁盘，沿蓝色箭头把 FlowAt.app 拖进「应用程序」。从该目录打开一次，主窗口与菜单栏就会一起启动。旧历史目录沿用。
 3. macOS 如果提示无法验证开发者，请先核对来源。仅在确认可信后，根据 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，到「系统设置 → 隐私与安全性」查看是否可为 FlowAt 选择「仍要打开」。如提示恶意软件、文件损坏或设备管理限制，请停止安装。请勿关闭系统保护。
 4. 首次安装会尝试注册登录启动，可在「设置 → 通用」调整。关闭窗口会保留菜单栏监测，可从菜单栏退出。
