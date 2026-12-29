@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/flowat-icon.png" width="88" alt="FlowAt 应用图标"></p>
 <h1 align="center">FlowAt</h1>
 <p align="center">在 Mac 上看实时网速，点一下用量高峰，就能查到哪些应用在传输。</p>
-<p align="center"><b>4.8.2 · Build 184</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.2/FlowAt-4.8.2-Build184-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">软件官方网站</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.2/FlowAt-4.8.2-Build184-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.8.2-Build184.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
+<p align="center"><b>4.8.3 · Build 188</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.3/FlowAt-4.8.3-Build188-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">软件官方网站</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.3/FlowAt-4.8.3-Build188-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.8.3-Build188.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
 
 本版尚未提交 Mac App Store。更新后首次启动会显示更新提示。本内测版使用本地临时签名，未经 Apple 公证。安装前请核对来源，并阅读下方的安装步骤和[数据说明](PRIVACY.md)。仓库提供闭源应用安装包和使用文档。
 
@@ -34,7 +34,7 @@
 
 在「网络环境情报 → 网络身份」查看分流图，核对 IPv4、IPv6 和 DNS 分别经过哪条线路。路由样本来自本机路由表，采样不向目标发包。点开网络环境评分，查看无线加密、路由、DNS 与自动代理四项依据。正常分流不扣分，缺少可靠路由样本时不评分。
 
-![网络环境评分、分流图和站点诊断入口，使用示例数据](docs/environment-482.png)
+![网络环境评分、分流图和站点诊断入口，使用示例数据](docs/environment-483.png)
 
 点分流图下方的站点即可进入诊断。可单独检测一个站点，也可确认后对照 Claude、ChatGPT 和 Gemini。点开结果查看响应、耗时、DNS 和握手阶段。GitHub 仅展示诊断。图中 ChatGPT 的三个入口均有响应，网页拒绝了匿名请求，因此扣 36 分。站点评分不能证明账号权限或预测账号风险。
 
@@ -56,20 +56,25 @@
 
 ## 安装和升级
 
-1. 下载 DMG，核对[文件校验值](SHA256-4.8.2-Build184.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
+1. 下载 DMG，核对[文件校验值](SHA256-4.8.3-Build188.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
 2. 打开磁盘，沿蓝色箭头把 FlowAt.app 拖进「应用程序」。从该目录打开一次，主窗口与菜单栏就会一起启动。旧历史目录沿用。
 3. macOS 如果提示无法验证开发者，请先核对来源。仅在确认可信后，根据 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，到「系统设置 → 隐私与安全性」查看是否可为 FlowAt 选择「仍要打开」。如提示恶意软件、文件损坏或设备管理限制，请停止安装。请勿关闭系统保护。
 4. 首次安装会尝试注册登录启动，可在「设置 → 通用」调整。关闭窗口会保留菜单栏监测，可从菜单栏退出。
 
 **4.6.2 及更早版本需手动安装一次。** 4.6.3 起可在「设置 → 通用」或菜单栏检查版本，点「下载更新」后由应用验证签名和完整性，再点「安装并重新打开」。需从可写的「应用程序」目录运行。旧版保留在 ~/Library/Application Support/FlowAt Updates/。macOS 仍可能要求确认。
 
-如果旧版无法连接更新源，可从本页下载 DMG 手动升级。4.8.2 已包含 4.7.7 的更新检查修复，无需单独安装中间版本。
+如果旧版无法连接更新源，可从本页下载 DMG 手动升级。4.8.3 已包含 4.7.7 的更新检查修复，无需单独安装中间版本。
 
 安装与版本统计默认开启，可在「设置 → 隐私」关闭。详情见[隐私、安全与使用说明](PRIVACY.md)。开发者网站为 [zhaojunyu.com](https://zhaojunyu.com/)。如需[反馈问题](https://github.com/zjyart/FlowAt/issues/new)，请附系统版本、构建号和复现步骤，先遮盖地址、应用列表及个人信息。[软件许可和第三方归属](LICENSE.md)
 
-## 4.8.2 累计更新
+## 4.8.3 累计更新
 
-在「设置」中切换中文和英文，在「外观」中选择日间或夜间主题。想查用量高峰时，点开分时曲线就能看到当时有哪些应用在传输。
+在「网络环境情报 → 网络身份」展开连接详情，小窗口也能同时看到下方四个站点。日间模式采用白底，侧栏底色沿窗口边缘延伸。
+
+### 4.8.2 → 4.8.3
+
+- 网络身份｜在「FlowAt 视觉」中收紧分流图和站点诊断之间的间距。连接详情可原位展开或收起，在 980 × 620 的默认窗口也能同时看到四个站点。
+- 日间模式｜网络身份页改用白色背景和浅色分区，侧栏底色仍环绕窗口。夜间配色、经典样式和其他页面延续原有设计。
 
 ### 4.8.1 → 4.8.2
 
