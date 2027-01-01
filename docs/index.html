@@ -160,8 +160,8 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
 <small>FlowAt FOR MAC</small>
 <h1>看清每一次流量起伏</h1>
 <p>点一下用量高峰，看看哪些应用在联网。</p>
-<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.8.3/FlowAt-4.8.3-Build188-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
-<div class="note">4.8.3 内测 · Apple 芯片 · macOS 13 及以上</div>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.8.4/FlowAt-4.8.4-Build198-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.8.4 内测 · Apple 芯片 · macOS 13 及以上</div>
 </section>
 <figure id="tour">
 <div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-482.png"><img alt="隧道筛选，使用示例数据" src="tunnel-482.png"><img alt="用量分析，使用示例数据" src="analysis-482.png"><img alt="网络环境，使用示例数据" src="environment-483.png"><img alt="站点评分，使用示例数据" src="services-482.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-482.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-482.png"></div>
@@ -265,6 +265,10 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
     <details><summary>网速和用量，应该看哪个？</summary>
       <p>想知道现在传得有多快，先看每秒传了多少数据。今天用了多少，查累计用量。持续 10 秒的 5 MB/s 和持续 1 秒的 50 MB/s，都会用掉约 50 MB。要复盘一场会议，可以在「分析 → 时段查询」里填入起止时间，逐分钟对照收发。</p>
     </details>
+    <details><summary>如何让指定应用直连？</summary>
+      <p>在概览点 VPN 盾牌，再切换应用旁的开关。核对变更并确认后，FlowAt 先备份当前订阅的专属脚本，再写入规则。在 Clash Verge 里选择规则模式，重载配置并核对新连接。直连会暴露本机出口地址。</p>
+      <p>「未直连」表示没有为这个应用强制直连，实际路径由订阅决定。应用路径无法确认时，请在「应用直连」中手动选择。已有自定义脚本时可复制片段，自行核对后添加。请勿将片段放进全局脚本。</p>
+    </details>
     <details><summary>为什么 VPN 用量不能再加到下载量里？</summary>
       <p>下载和上传描述方向，VPN、代理、直连描述路径。一份通过隧道下载的文件会同时出现在两个视角里。点「分析」顶栏的 VPN 盾牌，曲线、热力图和应用排行会一起筛选隧道流量。转发和传输开销也会让网卡读数与已识别应用的合计出现差异。</p>
     </details>
@@ -280,7 +284,8 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
     </details>
   </div>
 </section>
-<section class="changelog" id="changes"><h2>4.8.3 累计更新</h2><p>在「网络环境情报 → 网络身份」展开连接详情，小窗口也能同时看到下方四个站点。日间模式采用白底，侧栏底色沿窗口边缘延伸。</p><details><summary>逐版查看更新　4.5.0 至 4.8.3</summary>
+<section class="changelog" id="changes"><h2>4.8.4 累计更新</h2><p>点概览的 VPN 盾牌，查看近 30 天使用过隧道的应用。在「网络环境情报 → VPN」登记流量包，或调整当前 Clash Verge 订阅的分流规则。</p><details><summary>逐版查看更新　4.5.0 至 4.8.4</summary>
+<h3>4.8.3 → 4.8.4</h3><ul><li><b>隧道应用</b><span>在概览点 VPN 盾牌，可查看近 30 天用过隧道的应用。选定时段用量为零时，也能看到上次使用日期。</span></li><li><b>应用直连</b><span>在「网络环境情报 → VPN」或概览的隧道列表里调整应用。核对后仅写入当前 Clash Verge 订阅的专属脚本，保留订阅原文和可恢复的备份。</span></li><li><b>订阅规则</b><span>可调整域名与进程规则。写入或恢复后，请在 Clash Verge 的规则模式下重载并核对新连接。直连会暴露出口 IP，macOS 27 可能无法识别进程。</span></li><li><b>VPN 流量包</b><span>可登记月包或一次性包、校准已用量、设置余量提醒。本机按所有隧道收发量估算，实际余额请以服务商账单为准。</span></li><li><b>导航与主题</b><span>点 Wi-Fi 直接看实时状态，热点有独立入口。从分析进入 VPN 设置后可原路返回。升级后首次打开主窗口可选择经典、日间或夜间。</span></li><li><b>更新与响应</b><span>安装时提示如何退出旧版。新版会等待原进程退出，避免两份程序同时记录。主窗口先显示用量，再分批加载图标。</span></li></ul>
 <h3>4.8.2 → 4.8.3</h3><ul><li><b>网络身份</b><span>在「FlowAt 视觉」中收紧分流图和站点诊断之间的间距。连接详情可原位展开或收起，在 980 × 620 的默认窗口也能同时看到四个站点。</span></li><li><b>日间模式</b><span>网络身份页改用白色背景和浅色分区，侧栏底色仍环绕窗口。夜间配色、经典样式和其他页面延续原有设计。</span></li></ul>
 <h3>4.8.1 → 4.8.2</h3><ul><li><b>外观</b><span>在「设置 → 外观」中为 FlowAt 视觉选择日间或夜间主题。也可以切换到经典样式。</span></li><li><b>语言</b><span>在设置中切换简体中文和英文。应用详情、分时读数和网络操作随语言切换。</span></li><li><b>概览</b><span>点击全机速率、累计用量或来源应用，原位展开查看明细。点 Wi-Fi 图标直接进入无线页面，移动与热点保留独立入口。</span></li><li><b>监测</b><span>右上角显示当前监测状态。点击暂停会同时暂停后台记录，再点一次恢复。</span></li><li><b>分析</b><span>进入分析时沿用当前主题，减少夜间闪白。应用排行先显示读数，再展开流量构成与应用之间的连线。优化大批量历史记录的加载和长应用名的显示。</span></li></ul>
 <h3>4.7.9 → 4.8.1</h3><ul><li><b>蓝釉热力图</b><span>横向看 30 天，纵向看每天的 7 个时段。连续扫过格子时，高亮、时间和用量一起更新。点选格子查看该时段的应用排行。</span></li><li><b>上传提醒</b><span>分析页并排显示应用的后台上传量和平时用量。点开查看详情，有多条提醒时可逐条切换。</span></li><li><b>概览</b><span>打开窗口即可接续后台已采集的近一分钟速率。刚启动或恢复监测时，只展示已有记录。合计、下载和上传移到来源应用右侧。</span></li><li><b>分析</b><span>点 VPN 盾牌筛选隧道用量、曲线、热力图和应用排行。原历史查询并入「时段查询」，本机历史继续保留。</span></li><li><b>导航</b><span>顶栏统一日期、日历和搜索入口。点移动数据图标打开「移动与热点」。侧栏收起时显示方形按钮，展开后整行可点。</span></li><li><b>应用详情</b><span>点排行中的应用，在左侧查看占比和收发趋势。点「完整详情」查看分时明细，按 Esc 可收起摘要。</span></li><li><b>网络环境</b><span>评分只看无线加密、路由、DNS 和自动代理。正常分流不扣分，路由依据不足时不评分。分流图下方可直接打开站点诊断，出口核对和 DNS 工具移入「更多」。</span></li><li><b>功能调整</b><span>分析保留层流曲线与热力图。VPN 和历史查询改从分析进入。连接质量检测、统计说明和网络快照导入导出已停用，原有快照文件保留。</span></li></ul>

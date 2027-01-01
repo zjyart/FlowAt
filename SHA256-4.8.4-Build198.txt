@@ -1,0 +1,2 @@
+4623e4a91ecceb3bd62515c4cef3ec666cad187deb4858e4cd9ca5ef39d0b64a  FlowAt-4.8.4-Build198-arm64.dmg
+359731b3849d768deb8f6310ce75fc57ff59a2a55a30b7a0e3432adf816863ba  FlowAt-4.8.4-Build198-arm64.zip
