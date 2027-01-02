@@ -1,12 +1,14 @@
 <p align="center"><img src="docs/flowat-icon.png" width="88" alt="FlowAt 应用图标"></p>
 <h1 align="center">FlowAt</h1>
 <p align="center">在 Mac 上看实时网速，点一下用量高峰，就能查到哪些应用在传输。</p>
-<p align="center"><b>4.8.4 · Build 198</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
-<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.4/FlowAt-4.8.4-Build198-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">软件官方网站</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.4/FlowAt-4.8.4-Build198-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.8.4-Build198.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
+<p align="center"><b>4.8.5 · Build 201</b>　内测版　·　Apple 芯片　·　macOS 13 及以上</p>
+<p align="center"><a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.5/FlowAt-4.8.5-Build201-arm64.dmg"><b>下载 DMG</b></a>　·　<a href="https://zjyart.github.io/FlowAt/">软件官方网站</a>　·　<a href="https://github.com/zjyart/FlowAt/releases/download/v4.8.5/FlowAt-4.8.5-Build201-arm64.zip">下载 ZIP</a>　·　<a href="SHA256-4.8.5-Build201.txt">SHA-256</a>　·　<a href="PRIVACY.md">隐私与安全</a></p>
 
 本版尚未提交 Mac App Store。更新后首次启动会显示更新提示。本内测版使用本地临时签名，未经 Apple 公证。安装前请核对来源，并阅读下方的安装步骤和[数据说明](PRIVACY.md)。仓库提供闭源应用安装包和使用文档。
 
 ![概览的双向网速曲线、累计用量和来源应用，使用示例数据](docs/overview-482.png)
+
+点菜单栏网速查看最近一分钟的下载和上传曲线，点「今日用量」看收发和路径明细。主窗口可以留在当前时段。
 
 在「设置」顶部切换简体中文与 English。选择「外观 → FlowAt 视觉」后，可在日间和夜间主题之间切换。右上角的监测按钮可以暂停或恢复后台记录。
 
@@ -60,20 +62,27 @@
 
 ## 安装和升级
 
-1. 下载 DMG，核对[文件校验值](SHA256-4.8.4-Build198.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
+1. 下载 DMG，核对[文件校验值](SHA256-4.8.5-Build201.txt)。如已在运行旧版，先从菜单栏退出。升级前可保留一份旧应用。
 2. 打开磁盘，沿蓝色箭头把 FlowAt.app 拖进「应用程序」。从该目录打开一次，主窗口与菜单栏就会一起启动。旧历史目录沿用。
 3. macOS 如果提示无法验证开发者，请先核对来源。仅在确认可信后，根据 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，到「系统设置 → 隐私与安全性」查看是否可为 FlowAt 选择「仍要打开」。如提示恶意软件、文件损坏或设备管理限制，请停止安装。请勿关闭系统保护。
 4. 首次安装会尝试注册登录启动，可在「设置 → 通用」调整。关闭窗口会保留菜单栏监测，可从菜单栏退出。
 
 **4.6.2 及更早版本需手动安装一次。** 4.6.3 起可在「设置 → 通用」或菜单栏检查版本，点「下载更新」后由应用验证签名和完整性，再点「安装并重新打开」。需从可写的「应用程序」目录运行。旧版保留在 ~/Library/Application Support/FlowAt Updates/。macOS 仍可能要求确认。
 
-如果旧版无法连接更新源，可从本页下载 DMG 手动升级。4.8.4 已包含 4.7.7 的更新检查修复，无需单独安装中间版本。
+如果旧版无法连接更新源，可从本页下载 DMG 手动升级。4.8.5 已包含 4.7.7 的更新检查修复，无需单独安装中间版本。
 
 安装与版本统计默认开启，可在「设置 → 隐私」关闭。详情见[隐私、安全与使用说明](PRIVACY.md)。开发者网站为 [zhaojunyu.com](https://zhaojunyu.com/)。如需[反馈问题](https://github.com/zjyart/FlowAt/issues/new)，请附系统版本、构建号和复现步骤，先遮盖地址、应用列表及个人信息。[软件许可和第三方归属](LICENSE.md)
 
-## 4.8.4 累计更新
+## 4.8.5 累计更新
 
-点概览的 VPN 盾牌，查看近 30 天使用过隧道的应用。在「网络环境情报 → VPN」登记流量包，或调整当前 Clash Verge 订阅的分流规则。
+菜单栏小窗默认叠加下载和上传两条曲线。沿线回看网速，点「今日用量」就能展开流量明细。
+
+### 4.8.4 → 4.8.5
+
+- 菜单栏小窗｜点击菜单栏网速，在小窗里查看收发速率、今日用量和用量最高的两款应用。
+- 双线叠加｜下载和上传默认叠在同一张图上。点「下载」或「上传」单独查看，再点一次回到双线。可在「更多 → 收发视图」切换左右或上下分图。
+- 速率回看｜沿曲线移动鼠标可回看最近 60 秒。点按固定读数，再点一次或按 Esc 返回实时。回看时后台继续记录。
+- 今日用量｜点用量原位展开收发明细和流量路径，点应用查看分析。主窗口切换时段后，小窗仍按今天统计。
 
 ### 4.8.3 → 4.8.4
 
