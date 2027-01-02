@@ -160,8 +160,8 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
 <small>FlowAt FOR MAC</small>
 <h1>看清每一次流量起伏</h1>
 <p>点一下用量高峰，看看哪些应用在联网。</p>
-<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.8.5/FlowAt-4.8.5-Build201-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
-<div class="note">4.8.5 内测 · Apple 芯片 · macOS 13 及以上</div>
+<a class="get" href="https://github.com/zjyart/FlowAt/releases/download/v4.8.6/FlowAt-4.8.6-Build203-arm64.dmg"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Mac 内测版</a>
+<div class="note">4.8.6 内测 · Apple 芯片 · macOS 13 及以上</div>
 </section>
 <figure id="tour">
 <div class="screen"><img class="active" alt="概览，使用示例数据" src="overview-482.png"><img alt="隧道筛选，使用示例数据" src="tunnel-482.png"><img alt="用量分析，使用示例数据" src="analysis-482.png"><img alt="网络环境，使用示例数据" src="environment-483.png"><img alt="站点评分，使用示例数据" src="services-482.png"><img alt="Wi-Fi 信号与噪声，使用示例数据" src="wifi-482.png"><img alt="测点与估算覆盖范围，使用示例数据" src="coverage-482.png"></div>
@@ -284,7 +284,8 @@ body{--intro-height:min(2044px, calc(1850.484375px + 13.90625vw))}
     </details>
   </div>
 </section>
-<section class="changelog" id="changes"><h2>4.8.5 累计更新</h2><p>菜单栏小窗默认叠加下载和上传两条曲线。沿线回看网速，点「今日用量」就能展开流量明细。</p><details><summary>逐版查看更新　4.5.0 至 4.8.5</summary>
+<section class="changelog" id="changes"><h2>4.8.6 累计更新</h2><p>修复安装时旧版无法退出的问题。菜单栏小窗保留实时网速，鼠标移到曲线上时才显示该时刻的读数。</p><details><summary>逐版查看更新　4.5.0 至 4.8.6</summary>
+<h3>4.8.5 → 4.8.6</h3><ul><li><b>首次升级</b><span>从 4.8.4 或 4.8.5 更新时，若约 12 秒后提示新版启动较慢，请点「好」，在旧版按 ⌘Q 退出。新版会接着打开。</span></li><li><b>软件更新</b><span>修复安装弹窗挡住退出的问题。从本版起，更新时会先收起弹窗再退出，等旧版停止记录后，新版再接手。</span></li><li><b>菜单栏小窗</b><span>曲线上不再常驻峰值。鼠标移到曲线上，显示对应时刻的网速，移开后隐藏。点按可固定，按 Esc 回到实时。</span></li><li><b>双线叠加</b><span>指针靠近哪条线，就显示哪个方向的速度。蓝色代表下载，粉色代表上传。</span></li></ul>
 <h3>4.8.4 → 4.8.5</h3><ul><li><b>菜单栏小窗</b><span>点击菜单栏网速，在小窗里查看收发速率、今日用量和用量最高的两款应用。</span></li><li><b>双线叠加</b><span>下载和上传默认叠在同一张图上。点「下载」或「上传」单独查看，再点一次回到双线。可在「更多 → 收发视图」切换左右或上下分图。</span></li><li><b>速率回看</b><span>沿曲线移动鼠标可回看最近 60 秒。点按固定读数，再点一次或按 Esc 返回实时。回看时后台继续记录。</span></li><li><b>今日用量</b><span>点用量原位展开收发明细和流量路径，点应用查看分析。主窗口切换时段后，小窗仍按今天统计。</span></li></ul>
 <h3>4.8.3 → 4.8.4</h3><ul><li><b>隧道应用</b><span>在概览点 VPN 盾牌，可查看近 30 天用过隧道的应用。选定时段用量为零时，也能看到上次使用日期。</span></li><li><b>应用直连</b><span>在「网络环境情报 → VPN」或概览的隧道列表里调整应用。核对后仅写入当前 Clash Verge 订阅的专属脚本，保留订阅原文和可恢复的备份。</span></li><li><b>订阅规则</b><span>可调整域名与进程规则。写入或恢复后，请在 Clash Verge 的规则模式下重载并核对新连接。直连会暴露出口 IP，macOS 27 可能无法识别进程。</span></li><li><b>VPN 流量包</b><span>可登记月包或一次性包、校准已用量、设置余量提醒。本机按所有隧道收发量估算，实际余额请以服务商账单为准。</span></li><li><b>导航与主题</b><span>点 Wi-Fi 直接看实时状态，热点有独立入口。从分析进入 VPN 设置后可原路返回。升级后首次打开主窗口可选择经典、日间或夜间。</span></li><li><b>更新与响应</b><span>安装时提示如何退出旧版。新版会等待原进程退出，避免两份程序同时记录。主窗口先显示用量，再分批加载图标。</span></li></ul>
 <h3>4.8.2 → 4.8.3</h3><ul><li><b>网络身份</b><span>在「FlowAt 视觉」中收紧分流图和站点诊断之间的间距。连接详情可原位展开或收起，在 980 × 620 的默认窗口也能同时看到四个站点。</span></li><li><b>日间模式</b><span>网络身份页改用白色背景和浅色分区，侧栏底色仍环绕窗口。夜间配色、经典样式和其他页面延续原有设计。</span></li></ul>

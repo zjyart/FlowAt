@@ -1,0 +1,2 @@
+53890b316f448343614af1c0e572a47d481b625bfc1edcfe57e660bf7faafe92  FlowAt-4.8.6-Build203-arm64.dmg
+d8c298d623138e78b59afd248cdadf9fcb05ce41fcd8f85b6565a46850639faa  FlowAt-4.8.6-Build203-arm64.zip
